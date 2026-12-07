@@ -63,7 +63,30 @@ When we evaluate on 100 fixed test days, we report a **mean** and a **95% confid
 
 ---
 
-## How to run what exists today (Phase 0)
+## Phase 1 — the environment as a game
+
+ChargeWise wraps one simulated day in the **Gymnasium** API (`reset` / `step`):
+
+- **`reset(seed=...)`** builds a new synthetic day (prices + car sessions) and returns the first observation.
+- **`step(action)`** applies charging for one hour, returns `(observation, reward, terminated, truncated, info)`.
+- After **24 steps** the episode ends (`terminated=True`).
+
+### Constraints you will see in code
+
+1. **Per-port max rate** (11 kW) — a car cannot charge harder than the plug allows.
+2. **Station limit** (30 kW) — if everyone asks for full power, we **scale all requests down proportionally**. That shared bottleneck is why scheduling matters.
+3. **No overcharge** — delivered energy is clipped to remaining need.
+4. **Empty ports ignored** — discrete actions on empty plugs deliver 0 kW (also exposed as `action_masks()`).
+
+### Reward trade-off
+
+Each hour: `reward = - (energy_kWh * price)`.  
+When a car **departs** still short: subtract `unmet_penalty * unmet_kWh`.  
+Because `unmet_penalty` (default $1/kWh) is much higher than typical prices (~$0.08–$0.30), finishing cars usually beats chasing the cheapest hour.
+
+---
+
+## How to run what exists today (Phase 1)
 
 ```bash
 pip install -e ".[dev]"
@@ -71,4 +94,8 @@ pytest
 ruff check src tests
 ```
 
-More commands appear after each phase.
+Quick env smoke check:
+
+```bash
+python -c "from chargewise.env import ChargingEnv; e=ChargingEnv(); o,i=e.reset(seed=0); print(i['sessions'][:1], i['prices'][:4])"
+```

@@ -13,7 +13,7 @@ Hourly electricity prices change, and charging stations have a site-wide power l
 | Phase | Description | Status |
 |-------|-------------|--------|
 | 0 | Repo scaffold, config, CI, docs stub | done |
-| 1 | Prices, sessions, Gymnasium environment | pending |
+| 1 | Prices, sessions, Gymnasium environment | done |
 | 2 | Baselines + Oracle LP + metrics | pending |
 | 3 | PPO training + 100-day evaluation | pending |
 | 4 | Dashboard data export | pending |
