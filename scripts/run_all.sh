@@ -25,11 +25,7 @@ python -m chargewise.train
 echo "==> evaluate all methods on fixed test days"
 python -m chargewise.evaluate
 
-if [[ -f "src/chargewise/export_dashboard.py" ]]; then
-  echo "==> export dashboard JSON"
-  python -m chargewise.export_dashboard
-else
-  echo "==> export_dashboard.py not present yet (Phase 4); skipping"
-fi
+echo "==> export dashboard JSON"
+python -m chargewise.export_dashboard
 
 echo "run_all complete."

@@ -16,7 +16,7 @@ Hourly electricity prices change, and charging stations have a site-wide power l
 | 1 | Prices, sessions, Gymnasium environment | done |
 | 2 | Baselines + Oracle LP + metrics | done |
 | 3 | PPO training + 100-day evaluation | done |
-| 4 | Dashboard data export | pending |
+| 4 | Dashboard data export | done |
 | 5 | Interactive React dashboard | pending |
 | 6 | Polish, Docker, deploy, interview Q&A | pending |
 

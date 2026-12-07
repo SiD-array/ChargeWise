@@ -1,0 +1,27 @@
+{
+  "n_ports": 4,
+  "max_rate_kw": 11.0,
+  "station_limit_kw": 30.0,
+  "unmet_penalty": 1.0,
+  "action_levels": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "n_test_days": 100,
+  "methods": [
+    "asap",
+    "cheapest",
+    "edf",
+    "ppo",
+    "oracle"
+  ],
+  "data_label": "synthetic",
+  "oracle_note": "Oracle is an offline upper bound, not a fair competitor.",
+  "honest_notes": [
+    "Prices and car sessions are synthetic.",
+    "Oracle sees the full day offline \u2014 treat it as an upper bound only.",
+    "PPO beat Cheapest-hours on 0 of 100 test days (objective).",
+    "PPO beat ASAP on 32 of 100 test days (objective)."
+  ]
+}

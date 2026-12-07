@@ -117,12 +117,23 @@ In ChargeWise:
 
 ---
 
-## How to run what exists today (Phase 3)
+## Phase 4 — why export JSON at all?
+
+The dashboard is a **static site**: it cannot re-run Python. So we **export** every number the UI needs into `dashboard/public/data/*.json`.
+
+That enforces the honesty rule: if a chart shows “PPO saved 18%”, that value must exist in `metrics.json` from a real evaluation — the React app is not allowed to invent it.
+
+Sanity checks on export (and in tests): schedule shape, station limit never exceeded, energy delivered ≤ energy needed.
+
+---
+
+## How to run what exists today (Phase 4)
 
 ```bash
 pip install -e ".[dev]"
 pytest
 ruff check src tests
-python -m chargewise.train      # PPO + unmet_penalty ablation
-python -m chargewise.evaluate  # all methods on 100 test days
+python -m chargewise.train
+python -m chargewise.evaluate
+python -m chargewise.export_dashboard
 ```

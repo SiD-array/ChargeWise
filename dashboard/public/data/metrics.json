@@ -1,0 +1,5212 @@
+{
+  "per_day": {
+    "asap": [
+      {
+        "cost": 18.865261197206028,
+        "unmet_kwh": 0.0,
+        "objective": 18.865261197206028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.094130013704817,
+        "energy_delivered_kwh": 134.73572163880735,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.167831879911905,
+        "unmet_kwh": 0.0,
+        "objective": 18.167831879911905,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.869033850348412,
+        "energy_delivered_kwh": 97.46281326884439,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.934202299977871,
+        "unmet_kwh": 0.0,
+        "objective": 15.934202299977871,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 121.75751434153473,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.062789252774362,
+        "unmet_kwh": 0.0,
+        "objective": 16.062789252774362,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 109.25534123332696,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.273427555460017,
+        "unmet_kwh": 0.0,
+        "objective": 19.273427555460017,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.713924735572977,
+        "energy_delivered_kwh": 119.49564617226328,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.37006743641667,
+        "unmet_kwh": 0.0,
+        "objective": 18.37006743641667,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 105.01383049045768,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.9720112201298425,
+        "unmet_kwh": 0.0,
+        "objective": 7.9720112201298425,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.926974815337644,
+        "energy_delivered_kwh": 64.45540740153248,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.411487515642865,
+        "unmet_kwh": 0.0,
+        "objective": 19.411487515642865,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 122.63044024157054,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 24.893032173430896,
+        "unmet_kwh": 0.0,
+        "objective": 24.893032173430896,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.52024078734578,
+        "energy_delivered_kwh": 169.36410447870236,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.521146485560372,
+        "unmet_kwh": 0.0,
+        "objective": 16.521146485560372,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 120.68831911518329,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.022494787199456,
+        "unmet_kwh": 0.0,
+        "objective": 10.022494787199456,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 80.041302108982,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.24245796341046,
+        "unmet_kwh": 0.0,
+        "objective": 19.24245796341046,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 124.0516880566572,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.302106677156715,
+        "unmet_kwh": 0.0,
+        "objective": 21.302106677156715,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.37847639616166,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.085104435280822,
+        "unmet_kwh": 0.0,
+        "objective": 15.085104435280822,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.040022983668763,
+        "energy_delivered_kwh": 101.15964540548313,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.656212828639227,
+        "unmet_kwh": 0.0,
+        "objective": 25.656212828639227,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 161.08564378065932,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.951722490294028,
+        "unmet_kwh": 0.0,
+        "objective": 11.951722490294028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 72.51252410570024,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 23.463819598359684,
+        "unmet_kwh": 0.0,
+        "objective": 23.463819598359684,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 160.43814758950708,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.846907251567814,
+        "unmet_kwh": 0.0,
+        "objective": 15.846907251567814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 105.60316151861947,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.369944753641814,
+        "unmet_kwh": 0.0,
+        "objective": 10.369944753641814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 60.105966884846296,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.582867395059784,
+        "unmet_kwh": 0.0,
+        "objective": 11.582867395059784,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.292554724601786,
+        "energy_delivered_kwh": 76.16957085319672,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.578406730921689,
+        "unmet_kwh": 0.0,
+        "objective": 13.578406730921689,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.295293260016944,
+        "energy_delivered_kwh": 99.89153507966984,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.248255346199377,
+        "unmet_kwh": 0.0,
+        "objective": 9.248255346199377,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.09611779950184,
+        "energy_delivered_kwh": 75.84538550108647,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.245099843884947,
+        "unmet_kwh": 0.0,
+        "objective": 20.245099843884947,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 133.26031267870886,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.183536314571679,
+        "unmet_kwh": 0.0,
+        "objective": 14.183536314571679,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.75759529984109,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 26.07949020922781,
+        "unmet_kwh": 0.0,
+        "objective": 26.07949020922781,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.915207902688383,
+        "energy_delivered_kwh": 155.92924636561685,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.925523123913015,
+        "unmet_kwh": 0.0,
+        "objective": 9.925523123913015,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.376869955671697,
+        "energy_delivered_kwh": 64.09663089312926,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.999258778378476,
+        "unmet_kwh": 0.0,
+        "objective": 16.999258778378476,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.33703393397408,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.33292507022968,
+        "unmet_kwh": 0.0,
+        "objective": 19.33292507022968,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 23.477546949096066,
+        "energy_delivered_kwh": 122.6129525396353,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.848629117538888,
+        "unmet_kwh": 0.0,
+        "objective": 12.848629117538888,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.48909846003434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.67861826601711,
+        "unmet_kwh": 0.0,
+        "objective": 25.67861826601711,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.12456817101156,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.262663264070408,
+        "unmet_kwh": 0.0,
+        "objective": 14.262663264070408,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.821205444427918,
+        "energy_delivered_kwh": 101.53842387623597,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.855926343812072,
+        "unmet_kwh": 0.0,
+        "objective": 16.855926343812072,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.318973001971564,
+        "energy_delivered_kwh": 127.21404208129769,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.244733733424283,
+        "unmet_kwh": 0.0,
+        "objective": 19.244733733424283,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.400081943687823,
+        "energy_delivered_kwh": 114.98177932037613,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 28.870029075556715,
+        "unmet_kwh": 0.0,
+        "objective": 28.870029075556715,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.37636616089563,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.23696874038177,
+        "unmet_kwh": 0.0,
+        "objective": 14.23696874038177,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 91.12140497301222,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.928819695231056,
+        "unmet_kwh": 0.0,
+        "objective": 20.928819695231056,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.000000000000004,
+        "energy_delivered_kwh": 125.8256739040051,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 19.01877368071951,
+        "unmet_kwh": 0.0,
+        "objective": 19.01877368071951,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 127.36265568163559,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.872956539071055,
+        "unmet_kwh": 0.0,
+        "objective": 18.872956539071055,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 101.74573359384969,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.03146491003435,
+        "unmet_kwh": 0.0,
+        "objective": 18.03146491003435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.947819266289727,
+        "energy_delivered_kwh": 108.51249922739188,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.867462237737815,
+        "unmet_kwh": 0.0,
+        "objective": 11.867462237737815,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 80.46605427662466,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 10.567947745459925,
+        "unmet_kwh": 0.0,
+        "objective": 10.567947745459925,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.19318809706967,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 18.339428626484302,
+        "unmet_kwh": 0.0,
+        "objective": 18.339428626484302,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.64706099720476,
+        "energy_delivered_kwh": 113.65439734327279,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.487822035355563,
+        "unmet_kwh": 0.0,
+        "objective": 19.487822035355563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.482029875015755,
+        "energy_delivered_kwh": 138.20692808459802,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.69115388296592,
+        "unmet_kwh": 0.0,
+        "objective": 12.69115388296592,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.523309880086785,
+        "energy_delivered_kwh": 101.19150612483863,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 29.25977863715972,
+        "unmet_kwh": 0.0,
+        "objective": 29.25977863715972,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.578126888810317,
+        "energy_delivered_kwh": 191.83679635135718,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 21.974460421607365,
+        "unmet_kwh": 0.0,
+        "objective": 21.974460421607365,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.59318734247887,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.322449448026656,
+        "unmet_kwh": 0.0,
+        "objective": 20.322449448026656,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 132.52009653264102,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.507633302051367,
+        "unmet_kwh": 0.0,
+        "objective": 19.507633302051367,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.861079829726354,
+        "energy_delivered_kwh": 126.2469144337619,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.911640729595888,
+        "unmet_kwh": 0.0,
+        "objective": 21.911640729595888,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 161.04595937851857,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.53564997812061,
+        "unmet_kwh": 0.0,
+        "objective": 20.53564997812061,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.2536156400434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.072278569974042,
+        "unmet_kwh": 0.0,
+        "objective": 21.072278569974042,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.658814485100645,
+        "energy_delivered_kwh": 96.7476570288433,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.564005527662921,
+        "unmet_kwh": 0.0,
+        "objective": 15.564005527662921,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 95.52892319728005,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.011337095219249,
+        "unmet_kwh": 0.0,
+        "objective": 15.011337095219249,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.6291025579165,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.084367371314848,
+        "unmet_kwh": 0.0,
+        "objective": 16.084367371314848,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.449182529358243,
+        "energy_delivered_kwh": 113.73090536635524,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 12.668935224999348,
+        "unmet_kwh": 0.0,
+        "objective": 12.668935224999348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.27766100106693,
+        "energy_delivered_kwh": 88.36146426861723,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.07180854531086,
+        "unmet_kwh": 0.0,
+        "objective": 16.07180854531086,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 112.88706594733496,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.155342280792436,
+        "unmet_kwh": 0.0,
+        "objective": 12.155342280792436,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 81.17328783416869,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.601128586648004,
+        "unmet_kwh": 0.0,
+        "objective": 12.601128586648004,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.655059368786,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.407942216993952,
+        "unmet_kwh": 0.0,
+        "objective": 19.407942216993952,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 128.18929378947317,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.110428298935286,
+        "unmet_kwh": 0.0,
+        "objective": 20.110428298935286,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 121.88435206905952,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.141648449724956,
+        "unmet_kwh": 0.0,
+        "objective": 10.141648449724956,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 73.6288300826956,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.841517333456421,
+        "unmet_kwh": 0.0,
+        "objective": 15.841517333456421,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.530333895624835,
+        "energy_delivered_kwh": 112.00855763872582,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.059245420621012,
+        "unmet_kwh": 0.0,
+        "objective": 12.059245420621012,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.297552167463627,
+        "energy_delivered_kwh": 85.61090006240354,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.156372601132297,
+        "unmet_kwh": 0.0,
+        "objective": 19.156372601132297,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.998779768927605,
+        "energy_delivered_kwh": 142.5273563421788,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.844796522475697,
+        "unmet_kwh": 0.0,
+        "objective": 17.844796522475697,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.23931466447576,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.035344543369549,
+        "unmet_kwh": 0.0,
+        "objective": 14.035344543369549,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 85.45522421659379,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 17.950385554701256,
+        "unmet_kwh": 0.0,
+        "objective": 17.950385554701256,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.885835141977434,
+        "energy_delivered_kwh": 113.99569672162806,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.44690687497736,
+        "unmet_kwh": 0.0,
+        "objective": 17.44690687497736,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.20466627930193,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.184737307347316,
+        "unmet_kwh": 0.0,
+        "objective": 12.184737307347316,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.73481057178257,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.789580695484046,
+        "unmet_kwh": 0.0,
+        "objective": 11.789580695484046,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.599832966548384,
+        "energy_delivered_kwh": 107.35202975558158,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 13.10933467786378,
+        "unmet_kwh": 0.0,
+        "objective": 13.10933467786378,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.747017966493019,
+        "energy_delivered_kwh": 101.01123426334942,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.407161934243383,
+        "unmet_kwh": 0.0,
+        "objective": 14.407161934243383,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.52522496189265,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 22.817373357549435,
+        "unmet_kwh": 0.0,
+        "objective": 22.817373357549435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.611157957159026,
+        "energy_delivered_kwh": 106.16882890244226,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.951285711724442,
+        "unmet_kwh": 0.0,
+        "objective": 14.951285711724442,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 97.44609951874382,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.435362200906884,
+        "unmet_kwh": 0.0,
+        "objective": 12.435362200906884,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 79.58671608780826,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.79925972967104,
+        "unmet_kwh": 0.0,
+        "objective": 13.79925972967104,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.39956572005384,
+        "energy_delivered_kwh": 113.66612931160418,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.88554184629471,
+        "unmet_kwh": 0.0,
+        "objective": 12.88554184629471,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.723540184901935,
+        "energy_delivered_kwh": 77.40962570546704,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.54583124333099,
+        "unmet_kwh": 0.0,
+        "objective": 24.54583124333099,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 24.97116740877815,
+        "energy_delivered_kwh": 141.71482355591615,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.658623922130687,
+        "unmet_kwh": 0.0,
+        "objective": 16.658623922130687,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 108.65421667033975,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.174421864752164,
+        "unmet_kwh": 0.0,
+        "objective": 9.174421864752164,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.525363809301872,
+        "energy_delivered_kwh": 55.907998043786264,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 23.68659565500252,
+        "unmet_kwh": 0.0,
+        "objective": 23.68659565500252,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.2539889655542,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 21.079066249540134,
+        "unmet_kwh": 0.0,
+        "objective": 21.079066249540134,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.23840128736319,
+        "energy_delivered_kwh": 103.52550243759015,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.993587350320698,
+        "unmet_kwh": 0.0,
+        "objective": 8.993587350320698,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 66.57132588916367,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.290468644315787,
+        "unmet_kwh": 0.0,
+        "objective": 21.290468644315787,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 133.04146553004884,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.53401477905465,
+        "unmet_kwh": 0.0,
+        "objective": 13.53401477905465,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 100.6994306363201,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.073647723983457,
+        "unmet_kwh": 0.0,
+        "objective": 15.073647723983457,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.993256506293342,
+        "energy_delivered_kwh": 143.3495751041086,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.454427667391137,
+        "unmet_kwh": 0.0,
+        "objective": 21.454427667391137,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 154.32988564098034,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.975551872951737,
+        "unmet_kwh": 0.0,
+        "objective": 16.975551872951737,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.8951084524057,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.17611808461301,
+        "unmet_kwh": 0.0,
+        "objective": 19.17611808461301,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.74664164823211,
+        "energy_delivered_kwh": 120.41036620640175,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.701033144246495,
+        "unmet_kwh": 0.0,
+        "objective": 18.701033144246495,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.61386208822249,
+        "energy_delivered_kwh": 114.91216059715512,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.967012514557023,
+        "unmet_kwh": 0.0,
+        "objective": 14.967012514557023,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.9346487488261,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.475806218889218,
+        "unmet_kwh": 0.0,
+        "objective": 15.475806218889218,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 116.25911534511238,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 21.266359995640325,
+        "unmet_kwh": 0.0,
+        "objective": 21.266359995640325,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.56945047520232,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.886950152681948,
+        "unmet_kwh": 0.0,
+        "objective": 18.886950152681948,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.528243005169028,
+        "energy_delivered_kwh": 132.52270933316848,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.524585141946677,
+        "unmet_kwh": 0.0,
+        "objective": 12.524585141946677,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 90.37890811912195,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 14.380755118931308,
+        "unmet_kwh": 0.0,
+        "objective": 14.380755118931308,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.59614172853769,
+        "energy_delivered_kwh": 98.05977289677116,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 11.222050678744887,
+        "unmet_kwh": 0.0,
+        "objective": 11.222050678744887,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 81.77857175670162,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 9.971663500399348,
+        "unmet_kwh": 0.0,
+        "objective": 9.971663500399348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.738499968086666,
+        "energy_delivered_kwh": 76.79017737228381,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.71132296731328,
+        "unmet_kwh": 0.0,
+        "objective": 24.71132296731328,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 151.77732589356594,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 10.17292965285045,
+        "unmet_kwh": 0.0,
+        "objective": 10.17292965285045,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 70.17710042962607,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      }
+    ],
+    "cheapest": [
+      {
+        "cost": 13.619952115183157,
+        "unmet_kwh": 0.0,
+        "objective": 13.619952115183157,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 134.73572163880735,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.951480221865378,
+        "unmet_kwh": 0.0,
+        "objective": 15.951480221865378,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 97.46281326884439,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.892304475779536,
+        "unmet_kwh": 0.0,
+        "objective": 13.892304475779536,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 121.75751434153473,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.348781912252976,
+        "unmet_kwh": 0.0,
+        "objective": 13.348781912252976,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 109.25534123332696,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 13.479403742659425,
+        "unmet_kwh": 0.0,
+        "objective": 13.479403742659425,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.49564617226328,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.761287681156405,
+        "unmet_kwh": 0.0,
+        "objective": 15.761287681156405,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 105.01383049045768,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.502714977235481,
+        "unmet_kwh": 0.0,
+        "objective": 7.502714977235481,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 64.45540740153248,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.44383187270871,
+        "unmet_kwh": 0.0,
+        "objective": 15.44383187270871,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 122.63044024157054,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.973576908402563,
+        "unmet_kwh": 0.0,
+        "objective": 20.973576908402563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 169.36410447870236,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.998827281496972,
+        "unmet_kwh": 0.0,
+        "objective": 13.998827281496972,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 120.68831911518329,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 6.9577355049478165,
+        "unmet_kwh": 0.0,
+        "objective": 6.9577355049478165,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 80.041302108982,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 16.06809682202981,
+        "unmet_kwh": 0.0,
+        "objective": 16.06809682202981,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 124.0516880566572,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 17.155168122076986,
+        "unmet_kwh": 0.0,
+        "objective": 17.155168122076986,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.824723996617543,
+        "energy_delivered_kwh": 129.37847639616166,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.472508033579892,
+        "unmet_kwh": 0.0,
+        "objective": 11.472508033579892,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 101.15964540548313,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.87378673314204,
+        "unmet_kwh": 0.0,
+        "objective": 21.87378673314204,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 161.08564378065932,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 9.956040174377854,
+        "unmet_kwh": 0.0,
+        "objective": 9.956040174377854,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.512245789250727,
+        "energy_delivered_kwh": 72.51252410570024,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.567863166806134,
+        "unmet_kwh": 0.0,
+        "objective": 20.567863166806134,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 23.352553927325197,
+        "energy_delivered_kwh": 160.43814758950708,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.028476331597282,
+        "unmet_kwh": 0.0,
+        "objective": 13.028476331597282,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 105.60316151861947,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.930037270971396,
+        "unmet_kwh": 0.0,
+        "objective": 7.930037270971396,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.571744225270704,
+        "energy_delivered_kwh": 60.105966884846296,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 8.514506157716545,
+        "unmet_kwh": 0.0,
+        "objective": 8.514506157716545,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.60076002413576,
+        "energy_delivered_kwh": 76.16957085319672,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.423939188056549,
+        "unmet_kwh": 0.0,
+        "objective": 12.423939188056549,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 99.89153507966984,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.65562285854761,
+        "unmet_kwh": 0.0,
+        "objective": 8.65562285854761,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.762847080891174,
+        "energy_delivered_kwh": 75.84538550108647,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.674005750524389,
+        "unmet_kwh": 0.0,
+        "objective": 15.674005750524389,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 133.26031267870886,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 8.205366948384219,
+        "unmet_kwh": 0.0,
+        "objective": 8.205366948384219,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 75.75759529984109,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 20.014754839335907,
+        "unmet_kwh": 0.0,
+        "objective": 20.014754839335907,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 155.92924636561685,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 8.508105893815396,
+        "unmet_kwh": 0.0,
+        "objective": 8.508105893815396,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 64.09663089312926,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.454258687902547,
+        "unmet_kwh": 0.0,
+        "objective": 13.454258687902547,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.33703393397408,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.464977550046395,
+        "unmet_kwh": 0.0,
+        "objective": 15.464977550046395,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 122.6129525396353,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.766769632111444,
+        "unmet_kwh": 0.0,
+        "objective": 10.766769632111444,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.48909846003434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.864841954928274,
+        "unmet_kwh": 0.0,
+        "objective": 20.864841954928274,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.261882137850762,
+        "energy_delivered_kwh": 148.12456817101156,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.364446778719234,
+        "unmet_kwh": 0.0,
+        "objective": 12.364446778719234,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.821205444427918,
+        "energy_delivered_kwh": 101.53842387623597,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.581665860450203,
+        "unmet_kwh": 0.0,
+        "objective": 14.581665860450203,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.21404208129769,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 17.563875076586182,
+        "unmet_kwh": 0.0,
+        "objective": 17.563875076586182,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 114.98177932037613,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.382597574156254,
+        "unmet_kwh": 0.0,
+        "objective": 17.382597574156254,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.37636616089563,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.4327827381921,
+        "unmet_kwh": 0.0,
+        "objective": 11.4327827381921,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.799025533032687,
+        "energy_delivered_kwh": 91.12140497301222,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.837418385301106,
+        "unmet_kwh": 0.0,
+        "objective": 14.837418385301106,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 125.8256739040051,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 14.709427844949602,
+        "unmet_kwh": 0.0,
+        "objective": 14.709427844949602,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.57560219287315,
+        "energy_delivered_kwh": 127.36265568163559,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.80220736995608,
+        "unmet_kwh": 0.0,
+        "objective": 15.80220736995608,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 101.74573359384969,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.844653358100292,
+        "unmet_kwh": 0.0,
+        "objective": 15.844653358100292,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.947819266289727,
+        "energy_delivered_kwh": 108.51249922739188,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.811067367234806,
+        "unmet_kwh": 0.0,
+        "objective": 10.811067367234806,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 80.46605427662466,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 7.6888958336095,
+        "unmet_kwh": 0.0,
+        "objective": 7.6888958336095,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.19318809706967,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.357423642702813,
+        "unmet_kwh": 0.0,
+        "objective": 12.357423642702813,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.29067970423202,
+        "energy_delivered_kwh": 113.65439734327279,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.989828773217994,
+        "unmet_kwh": 0.0,
+        "objective": 17.989828773217994,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 138.20692808459802,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.151789518414915,
+        "unmet_kwh": 0.0,
+        "objective": 11.151789518414915,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 101.19150612483863,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 22.717309815880466,
+        "unmet_kwh": 0.0,
+        "objective": 22.717309815880466,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 191.83679635135718,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.855167595477312,
+        "unmet_kwh": 0.0,
+        "objective": 13.855167595477312,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.621619225304208,
+        "energy_delivered_kwh": 135.59318734247887,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.65404142077981,
+        "unmet_kwh": 0.0,
+        "objective": 17.65404142077981,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 132.52009653264102,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.43720673379477,
+        "unmet_kwh": 0.0,
+        "objective": 15.43720673379477,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.861079829726354,
+        "energy_delivered_kwh": 126.2469144337619,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.82426486948563,
+        "unmet_kwh": 0.0,
+        "objective": 17.82426486948563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.140208199955623,
+        "energy_delivered_kwh": 161.04595937851857,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 14.123891281452845,
+        "unmet_kwh": 0.0,
+        "objective": 14.123891281452845,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 117.2536156400434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.853054663524066,
+        "unmet_kwh": 0.0,
+        "objective": 13.853054663524066,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.7476570288433,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.854061850936215,
+        "unmet_kwh": 0.0,
+        "objective": 11.854061850936215,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 95.52892319728005,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.245282386466956,
+        "unmet_kwh": 0.0,
+        "objective": 12.245282386466956,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.6291025579165,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.872415308530949,
+        "unmet_kwh": 0.0,
+        "objective": 13.872415308530949,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.25439921602902,
+        "energy_delivered_kwh": 113.73090536635524,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 11.066833206846724,
+        "unmet_kwh": 0.0,
+        "objective": 11.066833206846724,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.27766100106693,
+        "energy_delivered_kwh": 88.36146426861723,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.673920115304462,
+        "unmet_kwh": 0.0,
+        "objective": 12.673920115304462,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 12.320020159425896,
+        "energy_delivered_kwh": 112.88706594733496,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.15261185252562,
+        "unmet_kwh": 0.0,
+        "objective": 12.15261185252562,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 81.17328783416869,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.235853785524599,
+        "unmet_kwh": 0.0,
+        "objective": 11.235853785524599,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.655059368786,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.25194426102585,
+        "unmet_kwh": 0.0,
+        "objective": 16.25194426102585,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 128.18929378947317,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.838211827918201,
+        "unmet_kwh": 0.0,
+        "objective": 13.838211827918201,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 121.88435206905952,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 8.493133563202665,
+        "unmet_kwh": 0.0,
+        "objective": 8.493133563202665,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 73.6288300826956,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.192145054835505,
+        "unmet_kwh": 0.0,
+        "objective": 14.192145054835505,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.00855763872582,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.146953678575839,
+        "unmet_kwh": 0.0,
+        "objective": 9.146953678575839,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.152951471438836,
+        "energy_delivered_kwh": 85.61090006240354,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.180057021084536,
+        "unmet_kwh": 0.0,
+        "objective": 18.180057021084536,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 142.5273563421788,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.555473175443222,
+        "unmet_kwh": 0.0,
+        "objective": 16.555473175443222,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.23931466447576,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.412639542901498,
+        "unmet_kwh": 0.0,
+        "objective": 9.412639542901498,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 85.45522421659379,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 15.476171568884466,
+        "unmet_kwh": 0.0,
+        "objective": 15.476171568884466,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.468291272139542,
+        "energy_delivered_kwh": 113.99569672162806,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.800522283550897,
+        "unmet_kwh": 0.0,
+        "objective": 16.800522283550897,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 119.20466627930193,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.565403750671628,
+        "unmet_kwh": 0.0,
+        "objective": 11.565403750671628,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.73481057178257,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.11888704156463,
+        "unmet_kwh": 0.0,
+        "objective": 10.11888704156463,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 107.35202975558158,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.52029422614676,
+        "unmet_kwh": 0.0,
+        "objective": 11.52029422614676,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 12.888435771255725,
+        "energy_delivered_kwh": 101.01123426334942,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.578727559439521,
+        "unmet_kwh": 0.0,
+        "objective": 11.578727559439521,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.52522496189265,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.709402210574961,
+        "unmet_kwh": 0.0,
+        "objective": 14.709402210574961,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.92697283564144,
+        "energy_delivered_kwh": 106.16882890244226,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.357711733243473,
+        "unmet_kwh": 0.0,
+        "objective": 12.357711733243473,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.530549758781376,
+        "energy_delivered_kwh": 97.44609951874382,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.100675562426844,
+        "unmet_kwh": 0.0,
+        "objective": 10.100675562426844,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 79.58671608780826,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.563754386250762,
+        "unmet_kwh": 0.0,
+        "objective": 10.563754386250762,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 113.66612931160418,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.332214751075472,
+        "unmet_kwh": 0.0,
+        "objective": 8.332214751075472,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.22232202362867,
+        "energy_delivered_kwh": 77.40962570546704,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.42264664879751,
+        "unmet_kwh": 0.0,
+        "objective": 19.42264664879751,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 141.71482355591615,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 15.214174211164254,
+        "unmet_kwh": 0.0,
+        "objective": 15.214174211164254,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 108.65421667033975,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.09701635571761,
+        "unmet_kwh": 0.0,
+        "objective": 7.09701635571761,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.358635992074888,
+        "energy_delivered_kwh": 55.907998043786264,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.80521324829607,
+        "unmet_kwh": 0.0,
+        "objective": 20.80521324829607,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.2539889655542,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 15.454858997291474,
+        "unmet_kwh": 0.0,
+        "objective": 15.454858997291474,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.52550243759015,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.218398609522621,
+        "unmet_kwh": 0.0,
+        "objective": 7.218398609522621,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 66.57132588916367,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.61218533712692,
+        "unmet_kwh": 0.0,
+        "objective": 18.61218533712692,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 133.04146553004884,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 12.683927607229238,
+        "unmet_kwh": 0.0,
+        "objective": 12.683927607229238,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.961978736068147,
+        "energy_delivered_kwh": 100.6994306363201,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.332133359928793,
+        "unmet_kwh": 0.0,
+        "objective": 13.332133359928793,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 143.3495751041086,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.057042466763008,
+        "unmet_kwh": 0.0,
+        "objective": 19.057042466763008,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 154.32988564098034,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 15.164524033246824,
+        "unmet_kwh": 0.0,
+        "objective": 15.164524033246824,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.8951084524057,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.171769102940612,
+        "unmet_kwh": 0.0,
+        "objective": 16.171769102940612,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 120.41036620640175,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.856390973243556,
+        "unmet_kwh": 0.0,
+        "objective": 17.856390973243556,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.61386208822249,
+        "energy_delivered_kwh": 114.91216059715512,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.943581298835534,
+        "unmet_kwh": 0.0,
+        "objective": 12.943581298835534,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.9346487488261,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.589996163296316,
+        "unmet_kwh": 0.0,
+        "objective": 13.589996163296316,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 116.25911534511238,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 17.34549447168819,
+        "unmet_kwh": 0.0,
+        "objective": 17.34549447168819,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.56945047520232,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.323442796496117,
+        "unmet_kwh": 0.16704345422967393,
+        "objective": 14.490486250725791,
+        "pct_fully_charged": 83.33333333333333,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 132.3556658789388,
+        "n_cars": 6,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.865270513668133,
+        "unmet_kwh": 0.0,
+        "objective": 10.865270513668133,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 90.37890811912195,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.737988242093904,
+        "unmet_kwh": 0.0,
+        "objective": 11.737988242093904,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.59614172853769,
+        "energy_delivered_kwh": 98.05977289677116,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.415362272003499,
+        "unmet_kwh": 0.0,
+        "objective": 9.415362272003499,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 81.77857175670162,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 8.313831835354982,
+        "unmet_kwh": 0.0,
+        "objective": 8.313831835354982,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.738499968086666,
+        "energy_delivered_kwh": 76.79017737228381,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.74573718058289,
+        "unmet_kwh": 0.0,
+        "objective": 18.74573718058289,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 151.77732589356594,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.0834739922382,
+        "unmet_kwh": 0.0,
+        "objective": 9.0834739922382,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 70.17710042962607,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      }
+    ],
+    "edf": [
+      {
+        "cost": 18.865261197206028,
+        "unmet_kwh": 0.0,
+        "objective": 18.865261197206028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.094130013704817,
+        "energy_delivered_kwh": 134.73572163880735,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.167831879911905,
+        "unmet_kwh": 0.0,
+        "objective": 18.167831879911905,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.869033850348412,
+        "energy_delivered_kwh": 97.46281326884439,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.934202299977871,
+        "unmet_kwh": 0.0,
+        "objective": 15.934202299977871,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 121.75751434153473,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.062789252774362,
+        "unmet_kwh": 0.0,
+        "objective": 16.062789252774362,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 109.25534123332696,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.273427555460017,
+        "unmet_kwh": 0.0,
+        "objective": 19.273427555460017,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.713924735572977,
+        "energy_delivered_kwh": 119.49564617226328,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.37006743641667,
+        "unmet_kwh": 0.0,
+        "objective": 18.37006743641667,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 105.01383049045768,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.9720112201298425,
+        "unmet_kwh": 0.0,
+        "objective": 7.9720112201298425,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.926974815337644,
+        "energy_delivered_kwh": 64.45540740153248,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.411487515642865,
+        "unmet_kwh": 0.0,
+        "objective": 19.411487515642865,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 122.63044024157054,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 24.893032173430896,
+        "unmet_kwh": 0.0,
+        "objective": 24.893032173430896,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.52024078734578,
+        "energy_delivered_kwh": 169.36410447870236,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.526879619147692,
+        "unmet_kwh": 0.0,
+        "objective": 16.526879619147692,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 120.68831911518329,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.074403932632798,
+        "unmet_kwh": 0.0,
+        "objective": 10.074403932632798,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 80.041302108982,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.17478728302234,
+        "unmet_kwh": 0.0,
+        "objective": 19.17478728302234,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 124.0516880566572,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.302106677156715,
+        "unmet_kwh": 0.0,
+        "objective": 21.302106677156715,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.37847639616166,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.085104435280822,
+        "unmet_kwh": 0.0,
+        "objective": 15.085104435280822,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.040022983668763,
+        "energy_delivered_kwh": 101.15964540548313,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.656212828639227,
+        "unmet_kwh": 0.0,
+        "objective": 25.656212828639227,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 161.08564378065932,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.951722490294028,
+        "unmet_kwh": 0.0,
+        "objective": 11.951722490294028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 72.51252410570024,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 23.46047228198794,
+        "unmet_kwh": 0.0,
+        "objective": 23.46047228198794,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 160.43814758950708,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.846907251567814,
+        "unmet_kwh": 0.0,
+        "objective": 15.846907251567814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 105.60316151861947,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.369944753641814,
+        "unmet_kwh": 0.0,
+        "objective": 10.369944753641814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 60.105966884846296,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.582867395059784,
+        "unmet_kwh": 0.0,
+        "objective": 11.582867395059784,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.292554724601786,
+        "energy_delivered_kwh": 76.16957085319672,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.578406730921689,
+        "unmet_kwh": 0.0,
+        "objective": 13.578406730921689,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.295293260016944,
+        "energy_delivered_kwh": 99.89153507966984,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.248255346199377,
+        "unmet_kwh": 0.0,
+        "objective": 9.248255346199377,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.09611779950184,
+        "energy_delivered_kwh": 75.84538550108647,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.22861853144628,
+        "unmet_kwh": 0.0,
+        "objective": 20.22861853144628,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 133.26031267870886,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.183536314571679,
+        "unmet_kwh": 0.0,
+        "objective": 14.183536314571679,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.75759529984109,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 26.07949020922781,
+        "unmet_kwh": 0.0,
+        "objective": 26.07949020922781,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.915207902688383,
+        "energy_delivered_kwh": 155.92924636561685,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.925523123913015,
+        "unmet_kwh": 0.0,
+        "objective": 9.925523123913015,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.376869955671697,
+        "energy_delivered_kwh": 64.09663089312926,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.999258778378476,
+        "unmet_kwh": 0.0,
+        "objective": 16.999258778378476,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.33703393397408,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.33292507022968,
+        "unmet_kwh": 0.0,
+        "objective": 19.33292507022968,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 23.477546949096066,
+        "energy_delivered_kwh": 122.6129525396353,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.848629117538888,
+        "unmet_kwh": 0.0,
+        "objective": 12.848629117538888,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.48909846003434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.67861826601711,
+        "unmet_kwh": 0.0,
+        "objective": 25.67861826601711,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.12456817101156,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.262663264070408,
+        "unmet_kwh": 0.0,
+        "objective": 14.262663264070408,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.821205444427918,
+        "energy_delivered_kwh": 101.53842387623597,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.855926343812072,
+        "unmet_kwh": 0.0,
+        "objective": 16.855926343812072,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.318973001971564,
+        "energy_delivered_kwh": 127.21404208129769,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.244733733424283,
+        "unmet_kwh": 0.0,
+        "objective": 19.244733733424283,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.400081943687823,
+        "energy_delivered_kwh": 114.98177932037613,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 28.870029075556715,
+        "unmet_kwh": 0.0,
+        "objective": 28.870029075556715,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.37636616089563,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.23696874038177,
+        "unmet_kwh": 0.0,
+        "objective": 14.23696874038177,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 91.12140497301222,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.916920701205882,
+        "unmet_kwh": 0.0,
+        "objective": 20.916920701205882,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 125.8256739040051,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 19.034300696461504,
+        "unmet_kwh": 0.0,
+        "objective": 19.034300696461504,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 127.36265568163559,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.872956539071055,
+        "unmet_kwh": 0.0,
+        "objective": 18.872956539071055,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 101.74573359384969,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.03146491003435,
+        "unmet_kwh": 0.0,
+        "objective": 18.03146491003435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.947819266289727,
+        "energy_delivered_kwh": 108.51249922739188,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.867462237737815,
+        "unmet_kwh": 0.0,
+        "objective": 11.867462237737815,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 80.46605427662466,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 10.567947745459925,
+        "unmet_kwh": 0.0,
+        "objective": 10.567947745459925,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.19318809706967,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 18.339428626484302,
+        "unmet_kwh": 0.0,
+        "objective": 18.339428626484302,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.64706099720476,
+        "energy_delivered_kwh": 113.65439734327279,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.487822035355563,
+        "unmet_kwh": 0.0,
+        "objective": 19.487822035355563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.482029875015755,
+        "energy_delivered_kwh": 138.20692808459802,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.69115388296592,
+        "unmet_kwh": 0.0,
+        "objective": 12.69115388296592,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.523309880086785,
+        "energy_delivered_kwh": 101.19150612483863,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 29.25977863715972,
+        "unmet_kwh": 0.0,
+        "objective": 29.25977863715972,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.578126888810317,
+        "energy_delivered_kwh": 191.83679635135718,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 21.974460421607365,
+        "unmet_kwh": 0.0,
+        "objective": 21.974460421607365,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.59318734247887,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.322449448026656,
+        "unmet_kwh": 0.0,
+        "objective": 20.322449448026656,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 132.52009653264102,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.507633302051367,
+        "unmet_kwh": 0.0,
+        "objective": 19.507633302051367,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.861079829726354,
+        "energy_delivered_kwh": 126.2469144337619,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.911640729595888,
+        "unmet_kwh": 0.0,
+        "objective": 21.911640729595888,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 161.04595937851857,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.53564997812061,
+        "unmet_kwh": 0.0,
+        "objective": 20.53564997812061,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.2536156400434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.072278569974042,
+        "unmet_kwh": 0.0,
+        "objective": 21.072278569974042,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.658814485100645,
+        "energy_delivered_kwh": 96.7476570288433,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.564005527662921,
+        "unmet_kwh": 0.0,
+        "objective": 15.564005527662921,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 95.52892319728005,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.011337095219249,
+        "unmet_kwh": 0.0,
+        "objective": 15.011337095219249,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.6291025579165,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.084367371314848,
+        "unmet_kwh": 0.0,
+        "objective": 16.084367371314848,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.449182529358243,
+        "energy_delivered_kwh": 113.73090536635524,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 12.668935224999348,
+        "unmet_kwh": 0.0,
+        "objective": 12.668935224999348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.27766100106693,
+        "energy_delivered_kwh": 88.36146426861723,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.07180854531086,
+        "unmet_kwh": 0.0,
+        "objective": 16.07180854531086,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 112.88706594733496,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.155342280792436,
+        "unmet_kwh": 0.0,
+        "objective": 12.155342280792436,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 81.17328783416869,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.601128586648004,
+        "unmet_kwh": 0.0,
+        "objective": 12.601128586648004,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.655059368786,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.35439851448566,
+        "unmet_kwh": 0.0,
+        "objective": 19.35439851448566,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 128.18929378947317,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.110428298935286,
+        "unmet_kwh": 0.0,
+        "objective": 20.110428298935286,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 121.88435206905952,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.141648449724956,
+        "unmet_kwh": 0.0,
+        "objective": 10.141648449724956,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 73.6288300826956,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.841517333456421,
+        "unmet_kwh": 0.0,
+        "objective": 15.841517333456421,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.530333895624835,
+        "energy_delivered_kwh": 112.00855763872582,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.059245420621012,
+        "unmet_kwh": 0.0,
+        "objective": 12.059245420621012,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.297552167463627,
+        "energy_delivered_kwh": 85.61090006240354,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.156372601132297,
+        "unmet_kwh": 0.0,
+        "objective": 19.156372601132297,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.998779768927605,
+        "energy_delivered_kwh": 142.5273563421788,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.844796522475697,
+        "unmet_kwh": 0.0,
+        "objective": 17.844796522475697,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.23931466447576,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.035344543369549,
+        "unmet_kwh": 0.0,
+        "objective": 14.035344543369549,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 85.45522421659379,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 17.950385554701256,
+        "unmet_kwh": 0.0,
+        "objective": 17.950385554701256,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.885835141977434,
+        "energy_delivered_kwh": 113.99569672162806,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.44690687497736,
+        "unmet_kwh": 0.0,
+        "objective": 17.44690687497736,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.20466627930193,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.184737307347316,
+        "unmet_kwh": 0.0,
+        "objective": 12.184737307347316,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.73481057178257,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.789580695484046,
+        "unmet_kwh": 0.0,
+        "objective": 11.789580695484046,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.599832966548384,
+        "energy_delivered_kwh": 107.35202975558158,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 13.10933467786378,
+        "unmet_kwh": 0.0,
+        "objective": 13.10933467786378,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.747017966493019,
+        "energy_delivered_kwh": 101.01123426334942,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.407161934243383,
+        "unmet_kwh": 0.0,
+        "objective": 14.407161934243383,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.52522496189265,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 22.817373357549435,
+        "unmet_kwh": 0.0,
+        "objective": 22.817373357549435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.611157957159026,
+        "energy_delivered_kwh": 106.16882890244226,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.951285711724442,
+        "unmet_kwh": 0.0,
+        "objective": 14.951285711724442,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 97.44609951874382,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.435362200906884,
+        "unmet_kwh": 0.0,
+        "objective": 12.435362200906884,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 79.58671608780826,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.79925972967104,
+        "unmet_kwh": 0.0,
+        "objective": 13.79925972967104,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.39956572005384,
+        "energy_delivered_kwh": 113.66612931160418,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.88554184629471,
+        "unmet_kwh": 0.0,
+        "objective": 12.88554184629471,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.723540184901935,
+        "energy_delivered_kwh": 77.40962570546704,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.54583124333099,
+        "unmet_kwh": 0.0,
+        "objective": 24.54583124333099,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 24.97116740877815,
+        "energy_delivered_kwh": 141.71482355591615,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.658623922130687,
+        "unmet_kwh": 0.0,
+        "objective": 16.658623922130687,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 108.65421667033975,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.174421864752164,
+        "unmet_kwh": 0.0,
+        "objective": 9.174421864752164,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.525363809301872,
+        "energy_delivered_kwh": 55.907998043786264,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 23.68659565500252,
+        "unmet_kwh": 0.0,
+        "objective": 23.68659565500252,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.2539889655542,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 21.079066249540134,
+        "unmet_kwh": 0.0,
+        "objective": 21.079066249540134,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.23840128736319,
+        "energy_delivered_kwh": 103.52550243759015,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.993587350320698,
+        "unmet_kwh": 0.0,
+        "objective": 8.993587350320698,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 66.57132588916367,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.290468644315787,
+        "unmet_kwh": 0.0,
+        "objective": 21.290468644315787,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 133.04146553004884,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.53401477905465,
+        "unmet_kwh": 0.0,
+        "objective": 13.53401477905465,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 100.6994306363201,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.073647723983457,
+        "unmet_kwh": 0.0,
+        "objective": 15.073647723983457,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.993256506293342,
+        "energy_delivered_kwh": 143.3495751041086,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.454427667391137,
+        "unmet_kwh": 0.0,
+        "objective": 21.454427667391137,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 154.32988564098034,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.975551872951737,
+        "unmet_kwh": 0.0,
+        "objective": 16.975551872951737,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.8951084524057,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.17611808461301,
+        "unmet_kwh": 0.0,
+        "objective": 19.17611808461301,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.74664164823211,
+        "energy_delivered_kwh": 120.41036620640175,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.701033144246495,
+        "unmet_kwh": 0.0,
+        "objective": 18.701033144246495,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.61386208822249,
+        "energy_delivered_kwh": 114.91216059715512,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.967012514557023,
+        "unmet_kwh": 0.0,
+        "objective": 14.967012514557023,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.9346487488261,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.475806218889218,
+        "unmet_kwh": 0.0,
+        "objective": 15.475806218889218,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 116.25911534511238,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 21.266359995640325,
+        "unmet_kwh": 0.0,
+        "objective": 21.266359995640325,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.56945047520232,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.886950152681948,
+        "unmet_kwh": 0.0,
+        "objective": 18.886950152681948,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.528243005169028,
+        "energy_delivered_kwh": 132.52270933316848,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.524585141946677,
+        "unmet_kwh": 0.0,
+        "objective": 12.524585141946677,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 90.37890811912195,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 14.380755118931308,
+        "unmet_kwh": 0.0,
+        "objective": 14.380755118931308,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.59614172853769,
+        "energy_delivered_kwh": 98.05977289677116,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 11.222050678744887,
+        "unmet_kwh": 0.0,
+        "objective": 11.222050678744887,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 81.77857175670162,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 9.971663500399348,
+        "unmet_kwh": 0.0,
+        "objective": 9.971663500399348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.738499968086666,
+        "energy_delivered_kwh": 76.79017737228381,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.71132296731328,
+        "unmet_kwh": 0.0,
+        "objective": 24.71132296731328,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 151.77732589356594,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 10.17292965285045,
+        "unmet_kwh": 0.0,
+        "objective": 10.17292965285045,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 70.17710042962607,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      }
+    ],
+    "ppo": [
+      {
+        "cost": 18.865261197206028,
+        "unmet_kwh": 0.0,
+        "objective": 18.865261197206028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.094130013704817,
+        "energy_delivered_kwh": 134.73572163880735,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.167831879911905,
+        "unmet_kwh": 0.0,
+        "objective": 18.167831879911905,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.869033850348412,
+        "energy_delivered_kwh": 97.46281326884439,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.850883702303436,
+        "unmet_kwh": 0.0,
+        "objective": 15.850883702303436,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 121.75751434153473,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 16.062789252774362,
+        "unmet_kwh": 0.0,
+        "objective": 16.062789252774362,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 109.25534123332696,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.273427555460017,
+        "unmet_kwh": 0.0,
+        "objective": 19.273427555460017,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.713924735572977,
+        "energy_delivered_kwh": 119.49564617226328,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.152171316976307,
+        "unmet_kwh": 0.0,
+        "objective": 18.152171316976307,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 105.01383049045768,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.9720112201298425,
+        "unmet_kwh": 0.0,
+        "objective": 7.9720112201298425,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.926974815337644,
+        "energy_delivered_kwh": 64.45540740153248,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.49593543862032,
+        "unmet_kwh": 0.0,
+        "objective": 19.49593543862032,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 122.63044024157054,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 24.81657712264387,
+        "unmet_kwh": 0.02024078734578083,
+        "objective": 24.83681790998965,
+        "pct_fully_charged": 85.71428571428571,
+        "peak_load_kw": 22.499999999999996,
+        "energy_delivered_kwh": 169.34386369135655,
+        "n_cars": 7,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.539107519641917,
+        "unmet_kwh": 0.0,
+        "objective": 16.539107519641917,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 120.68831911518329,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.970585641766112,
+        "unmet_kwh": 0.0,
+        "objective": 9.970585641766112,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 80.041302108982,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 19.17871574950589,
+        "unmet_kwh": 0.0,
+        "objective": 19.17871574950589,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 124.0516880566572,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.302106677156715,
+        "unmet_kwh": 0.0,
+        "objective": 21.302106677156715,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.37847639616166,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.99625499460362,
+        "unmet_kwh": 0.0,
+        "objective": 14.99625499460362,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.040022983668763,
+        "energy_delivered_kwh": 101.15964540548313,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.49564550321995,
+        "unmet_kwh": 0.0,
+        "objective": 25.49564550321995,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 161.08564378065932,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.951722490294028,
+        "unmet_kwh": 0.0,
+        "objective": 11.951722490294028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 72.51252410570024,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 23.434142209608062,
+        "unmet_kwh": 0.0,
+        "objective": 23.434142209608062,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 160.43814758950708,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.846907251567814,
+        "unmet_kwh": 0.0,
+        "objective": 15.846907251567814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 105.60316151861947,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.369944753641814,
+        "unmet_kwh": 0.0,
+        "objective": 10.369944753641814,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 60.105966884846296,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.608866344033371,
+        "unmet_kwh": 0.0,
+        "objective": 11.608866344033371,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.292554724601786,
+        "energy_delivered_kwh": 76.16957085319672,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.578406730921689,
+        "unmet_kwh": 0.0,
+        "objective": 13.578406730921689,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.295293260016944,
+        "energy_delivered_kwh": 99.89153507966984,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.304397209801305,
+        "unmet_kwh": 0.0,
+        "objective": 9.304397209801305,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.84538550108647,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.14056488339981,
+        "unmet_kwh": 0.0,
+        "objective": 20.14056488339981,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 133.26031267870886,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.183536314571679,
+        "unmet_kwh": 0.0,
+        "objective": 14.183536314571679,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.75759529984109,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 26.07949020922781,
+        "unmet_kwh": 0.0,
+        "objective": 26.07949020922781,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.915207902688383,
+        "energy_delivered_kwh": 155.92924636561685,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.925523123913015,
+        "unmet_kwh": 0.0,
+        "objective": 9.925523123913015,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.376869955671697,
+        "energy_delivered_kwh": 64.09663089312926,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.999258778378476,
+        "unmet_kwh": 0.0,
+        "objective": 16.999258778378476,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.33703393397408,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.596418339409944,
+        "unmet_kwh": 3.552713678800501e-15,
+        "objective": 19.596418339409947,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.477546949096066,
+        "energy_delivered_kwh": 122.6129525396353,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.848629117538888,
+        "unmet_kwh": 0.0,
+        "objective": 12.848629117538888,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.48909846003434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 25.72773546438749,
+        "unmet_kwh": 0.0,
+        "objective": 25.72773546438749,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.12456817101156,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.278193406887612,
+        "unmet_kwh": 0.0,
+        "objective": 14.278193406887612,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.821205444427918,
+        "energy_delivered_kwh": 101.53842387623597,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.855926343812072,
+        "unmet_kwh": 0.0,
+        "objective": 16.855926343812072,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.318973001971564,
+        "energy_delivered_kwh": 127.21404208129769,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.503636471183057,
+        "unmet_kwh": 0.7106011748121261,
+        "objective": 19.214237645995183,
+        "pct_fully_charged": 83.33333333333333,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 114.27117814556401,
+        "n_cars": 6,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 28.396922318066242,
+        "unmet_kwh": 3.552713678800501e-15,
+        "objective": 28.396922318066245,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.37636616089563,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.23696874038177,
+        "unmet_kwh": 0.0,
+        "objective": 14.23696874038177,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 91.12140497301222,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.63468333226155,
+        "unmet_kwh": 0.0,
+        "objective": 20.63468333226155,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 125.8256739040051,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 19.003381133521984,
+        "unmet_kwh": 0.0,
+        "objective": 19.003381133521984,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 127.36265568163559,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.872956539071055,
+        "unmet_kwh": 0.0,
+        "objective": 18.872956539071055,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 101.74573359384969,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.03146491003435,
+        "unmet_kwh": 0.0,
+        "objective": 18.03146491003435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.947819266289727,
+        "energy_delivered_kwh": 108.51249922739188,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.037316760511835,
+        "unmet_kwh": 0.0,
+        "objective": 12.037316760511835,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 80.46605427662466,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 10.567947745459925,
+        "unmet_kwh": 0.0,
+        "objective": 10.567947745459925,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.19318809706967,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 18.08134560839853,
+        "unmet_kwh": 0.0,
+        "objective": 18.08134560839853,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 25.856381292972745,
+        "energy_delivered_kwh": 113.65439734327279,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.47103349440595,
+        "unmet_kwh": 0.0,
+        "objective": 19.47103349440595,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.482029875015755,
+        "energy_delivered_kwh": 138.20692808459802,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.69115388296592,
+        "unmet_kwh": 0.0,
+        "objective": 12.69115388296592,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.523309880086785,
+        "energy_delivered_kwh": 101.19150612483863,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 28.997970258850685,
+        "unmet_kwh": 0.0,
+        "objective": 28.997970258850685,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.578126888810317,
+        "energy_delivered_kwh": 191.83679635135718,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.705340379446312,
+        "unmet_kwh": 0.0,
+        "objective": 20.705340379446312,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.999999999999998,
+        "energy_delivered_kwh": 135.59318734247887,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.39791429802189,
+        "unmet_kwh": 0.0,
+        "objective": 20.39791429802189,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 132.52009653264102,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.429220285287286,
+        "unmet_kwh": 0.0,
+        "objective": 19.429220285287286,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.861079829726354,
+        "energy_delivered_kwh": 126.2469144337619,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.906725858785435,
+        "unmet_kwh": 0.0,
+        "objective": 21.906725858785435,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 161.04595937851857,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.522523605974836,
+        "unmet_kwh": 0.0,
+        "objective": 20.522523605974836,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.2536156400434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.072278569974042,
+        "unmet_kwh": 0.0,
+        "objective": 21.072278569974042,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.658814485100645,
+        "energy_delivered_kwh": 96.7476570288433,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.596137107120267,
+        "unmet_kwh": 0.0,
+        "objective": 15.596137107120267,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 95.52892319728005,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.95246038483007,
+        "unmet_kwh": 0.0,
+        "objective": 14.95246038483007,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.6291025579165,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 15.889765986419999,
+        "unmet_kwh": 0.0,
+        "objective": 15.889765986419999,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.949182529358243,
+        "energy_delivered_kwh": 113.73090536635524,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 12.668935224999348,
+        "unmet_kwh": 0.0,
+        "objective": 12.668935224999348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.27766100106693,
+        "energy_delivered_kwh": 88.36146426861723,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.07180854531086,
+        "unmet_kwh": 0.0,
+        "objective": 16.07180854531086,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 112.88706594733496,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.155342280792436,
+        "unmet_kwh": 0.0,
+        "objective": 12.155342280792436,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 81.17328783416869,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.619090980227002,
+        "unmet_kwh": 0.0,
+        "objective": 12.619090980227002,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.655059368786,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.12443768308531,
+        "unmet_kwh": 3.552713678800501e-15,
+        "objective": 19.124437683085315,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 128.18929378947317,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.952543867201925,
+        "unmet_kwh": 0.0,
+        "objective": 19.952543867201925,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 121.88435206905952,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.118635076018876,
+        "unmet_kwh": 0.0,
+        "objective": 10.118635076018876,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 73.6288300826956,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.89687498351109,
+        "unmet_kwh": 0.0,
+        "objective": 15.89687498351109,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.530333895624835,
+        "energy_delivered_kwh": 112.00855763872582,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.06779391488564,
+        "unmet_kwh": 0.0,
+        "objective": 12.06779391488564,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.297552167463627,
+        "energy_delivered_kwh": 85.61090006240354,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.334604143499668,
+        "unmet_kwh": 0.0,
+        "objective": 19.334604143499668,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.998779768927605,
+        "energy_delivered_kwh": 142.5273563421788,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.793300419067222,
+        "unmet_kwh": 0.0,
+        "objective": 17.793300419067222,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.23931466447576,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.035344543369549,
+        "unmet_kwh": 0.0,
+        "objective": 14.035344543369549,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 85.45522421659379,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 17.950385554701256,
+        "unmet_kwh": 0.0,
+        "objective": 17.950385554701256,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.885835141977434,
+        "energy_delivered_kwh": 113.99569672162806,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.50515707283197,
+        "unmet_kwh": 0.0,
+        "objective": 17.50515707283197,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 119.20466627930193,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.184737307347316,
+        "unmet_kwh": 0.0,
+        "objective": 12.184737307347316,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.73481057178257,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.789580695484046,
+        "unmet_kwh": 0.0,
+        "objective": 11.789580695484046,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.599832966548384,
+        "energy_delivered_kwh": 107.35202975558158,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 13.107283204007006,
+        "unmet_kwh": 0.0,
+        "objective": 13.107283204007006,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.747017966493019,
+        "energy_delivered_kwh": 101.01123426334942,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.456577235209679,
+        "unmet_kwh": 0.0,
+        "objective": 14.456577235209679,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.52522496189265,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 22.281760487363776,
+        "unmet_kwh": 0.0,
+        "objective": 22.281760487363776,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.499999999999996,
+        "energy_delivered_kwh": 106.16882890244226,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.951285711724442,
+        "unmet_kwh": 0.0,
+        "objective": 14.951285711724442,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 97.44609951874382,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.435362200906884,
+        "unmet_kwh": 0.0,
+        "objective": 12.435362200906884,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 79.58671608780826,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.79925972967104,
+        "unmet_kwh": 0.0,
+        "objective": 13.79925972967104,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.39956572005384,
+        "energy_delivered_kwh": 113.66612931160418,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.88554184629471,
+        "unmet_kwh": 0.0,
+        "objective": 12.88554184629471,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.723540184901935,
+        "energy_delivered_kwh": 77.40962570546704,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.543337394595163,
+        "unmet_kwh": 0.0,
+        "objective": 24.543337394595163,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.97116740877815,
+        "energy_delivered_kwh": 141.71482355591615,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.658623922130687,
+        "unmet_kwh": 0.0,
+        "objective": 16.658623922130687,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 108.65421667033975,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.174421864752164,
+        "unmet_kwh": 0.0,
+        "objective": 9.174421864752164,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 14.525363809301872,
+        "energy_delivered_kwh": 55.907998043786264,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 23.656000373695164,
+        "unmet_kwh": 0.0,
+        "objective": 23.656000373695164,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.2539889655542,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.695558081585908,
+        "unmet_kwh": 1.3508537812264123,
+        "objective": 22.04641186281232,
+        "pct_fully_charged": 80.0,
+        "peak_load_kw": 17.142857142857142,
+        "energy_delivered_kwh": 102.17464865636374,
+        "n_cars": 5,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 8.993587350320698,
+        "unmet_kwh": 0.0,
+        "objective": 8.993587350320698,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 66.57132588916367,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.533502209801476,
+        "unmet_kwh": 3.389517731672713,
+        "objective": 23.923019941474188,
+        "pct_fully_charged": 85.71428571428571,
+        "peak_load_kw": 14.999999999999998,
+        "energy_delivered_kwh": 129.65194779837614,
+        "n_cars": 7,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.258265032065776,
+        "unmet_kwh": 1.5616752144773152,
+        "objective": 14.81994024654309,
+        "pct_fully_charged": 80.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 99.13775542184277,
+        "n_cars": 5,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 15.118687006216554,
+        "unmet_kwh": 0.0,
+        "objective": 15.118687006216554,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.993256506293342,
+        "energy_delivered_kwh": 143.3495751041086,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 21.559759580967764,
+        "unmet_kwh": 0.0,
+        "objective": 21.559759580967764,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 20.0,
+        "energy_delivered_kwh": 154.32988564098034,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 16.985352587896678,
+        "unmet_kwh": 0.0,
+        "objective": 16.985352587896678,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.8951084524057,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.39055937476477,
+        "unmet_kwh": 0.0,
+        "objective": 19.39055937476477,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.04479253620888,
+        "energy_delivered_kwh": 120.41036620640175,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.71342974707304,
+        "unmet_kwh": 0.0,
+        "objective": 18.71342974707304,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 25.61386208822249,
+        "energy_delivered_kwh": 114.91216059715512,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.072726674833724,
+        "unmet_kwh": 0.0,
+        "objective": 15.072726674833724,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.9346487488261,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.475806218889218,
+        "unmet_kwh": 0.0,
+        "objective": 15.475806218889218,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 116.25911534511238,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 21.266359995640325,
+        "unmet_kwh": 0.0,
+        "objective": 21.266359995640325,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.56945047520232,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.183015635608,
+        "unmet_kwh": 0.0,
+        "objective": 18.183015635608,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.67110014802617,
+        "energy_delivered_kwh": 132.52270933316848,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.524585141946677,
+        "unmet_kwh": 0.0,
+        "objective": 12.524585141946677,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 90.37890811912195,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 14.463190277820082,
+        "unmet_kwh": 0.0,
+        "objective": 14.463190277820082,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.59614172853769,
+        "energy_delivered_kwh": 98.05977289677116,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 11.222050678744887,
+        "unmet_kwh": 0.0,
+        "objective": 11.222050678744887,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 81.77857175670162,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 9.971663500399348,
+        "unmet_kwh": 0.0,
+        "objective": 9.971663500399348,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.738499968086666,
+        "energy_delivered_kwh": 76.79017737228381,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 24.46319312838813,
+        "unmet_kwh": 0.0,
+        "objective": 24.46319312838813,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 151.77732589356594,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 10.17292965285045,
+        "unmet_kwh": 0.0,
+        "objective": 10.17292965285045,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 70.17710042962607,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      }
+    ],
+    "oracle": [
+      {
+        "cost": 13.619952115183157,
+        "unmet_kwh": 0.0,
+        "objective": 13.619952115183157,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 134.73572163880735,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.951480221865378,
+        "unmet_kwh": 0.0,
+        "objective": 15.951480221865378,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 97.46281326884439,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.892304475779536,
+        "unmet_kwh": 0.0,
+        "objective": 13.892304475779536,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 121.75751434153473,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.348781912252976,
+        "unmet_kwh": 0.0,
+        "objective": 13.348781912252976,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 109.25534123332696,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 13.479403742659425,
+        "unmet_kwh": 0.0,
+        "objective": 13.479403742659425,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.49564617226328,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.761287681156405,
+        "unmet_kwh": 0.0,
+        "objective": 15.761287681156405,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 105.01383049045768,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.502714977235481,
+        "unmet_kwh": 0.0,
+        "objective": 7.502714977235481,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 64.45540740153248,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.44383187270871,
+        "unmet_kwh": 0.0,
+        "objective": 15.44383187270871,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 122.63044024157054,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 20.973576908402563,
+        "unmet_kwh": 0.0,
+        "objective": 20.973576908402563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 169.36410447870236,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.998827281496972,
+        "unmet_kwh": 0.0,
+        "objective": 13.998827281496972,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 120.68831911518329,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 6.9577355049478165,
+        "unmet_kwh": 0.0,
+        "objective": 6.9577355049478165,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 80.041302108982,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 15.988710055435174,
+        "unmet_kwh": 0.0,
+        "objective": 15.988710055435174,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 124.0516880566572,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 17.155168122076986,
+        "unmet_kwh": 0.0,
+        "objective": 17.155168122076986,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.824723996617543,
+        "energy_delivered_kwh": 129.37847639616166,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.472508033579892,
+        "unmet_kwh": 0.0,
+        "objective": 11.472508033579892,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 101.15964540548313,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 21.87378673314204,
+        "unmet_kwh": 0.0,
+        "objective": 21.87378673314204,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 161.08564378065932,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 9.956040174377854,
+        "unmet_kwh": 0.0,
+        "objective": 9.956040174377854,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.512245789250727,
+        "energy_delivered_kwh": 72.51252410570024,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 20.567863166806134,
+        "unmet_kwh": 0.0,
+        "objective": 20.567863166806134,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 23.352553927325197,
+        "energy_delivered_kwh": 160.43814758950708,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.028476331597282,
+        "unmet_kwh": 0.0,
+        "objective": 13.028476331597282,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 105.60316151861947,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.930037270971396,
+        "unmet_kwh": 0.0,
+        "objective": 7.930037270971396,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 13.571744225270704,
+        "energy_delivered_kwh": 60.105966884846296,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 8.514506157716545,
+        "unmet_kwh": 0.0,
+        "objective": 8.514506157716545,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.60076002413576,
+        "energy_delivered_kwh": 76.16957085319672,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.423939188056549,
+        "unmet_kwh": 0.0,
+        "objective": 12.423939188056549,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 99.89153507966984,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.65562285854761,
+        "unmet_kwh": 0.0,
+        "objective": 8.65562285854761,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.762847080891174,
+        "energy_delivered_kwh": 75.84538550108647,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 15.578152181688028,
+        "unmet_kwh": 0.0,
+        "objective": 15.578152181688028,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 133.26031267870886,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 8.205366948384219,
+        "unmet_kwh": 0.0,
+        "objective": 8.205366948384219,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 75.75759529984109,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 20.014754839335907,
+        "unmet_kwh": 0.0,
+        "objective": 20.014754839335907,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 155.92924636561685,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 8.508105893815396,
+        "unmet_kwh": 0.0,
+        "objective": 8.508105893815396,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 64.09663089312926,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.454258687902547,
+        "unmet_kwh": 0.0,
+        "objective": 13.454258687902547,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 119.33703393397408,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.462903436494333,
+        "unmet_kwh": 0.0,
+        "objective": 15.462903436494333,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 122.6129525396353,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.766769632111444,
+        "unmet_kwh": 0.0,
+        "objective": 10.766769632111444,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.48909846003434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.864841954928274,
+        "unmet_kwh": 0.0,
+        "objective": 20.864841954928274,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 29.261882137850762,
+        "energy_delivered_kwh": 148.12456817101156,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.364446778719234,
+        "unmet_kwh": 0.0,
+        "objective": 12.364446778719234,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.821205444427918,
+        "energy_delivered_kwh": 101.53842387623597,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 14.581665860450203,
+        "unmet_kwh": 0.0,
+        "objective": 14.581665860450203,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.21404208129769,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 17.563875076586182,
+        "unmet_kwh": 0.0,
+        "objective": 17.563875076586182,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 114.98177932037613,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.382597574156254,
+        "unmet_kwh": 0.0,
+        "objective": 17.382597574156254,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 135.37636616089563,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.4327827381921,
+        "unmet_kwh": 0.0,
+        "objective": 11.4327827381921,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.799025533032687,
+        "energy_delivered_kwh": 91.12140497301222,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.837418385301106,
+        "unmet_kwh": 0.0,
+        "objective": 14.837418385301106,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 125.8256739040051,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 14.709427844949602,
+        "unmet_kwh": 0.0,
+        "objective": 14.709427844949602,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.57560219287315,
+        "energy_delivered_kwh": 127.36265568163559,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.80220736995608,
+        "unmet_kwh": 0.0,
+        "objective": 15.80220736995608,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 101.74573359384969,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.844653358100292,
+        "unmet_kwh": 0.0,
+        "objective": 15.844653358100292,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.947819266289727,
+        "energy_delivered_kwh": 108.51249922739188,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.702178014953269,
+        "unmet_kwh": 0.0,
+        "objective": 10.702178014953269,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 80.46605427662466,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 7.6888958336095,
+        "unmet_kwh": 0.0,
+        "objective": 7.6888958336095,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 75.19318809706967,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.357423642702813,
+        "unmet_kwh": 0.0,
+        "objective": 12.357423642702813,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 19.29067970423202,
+        "energy_delivered_kwh": 113.65439734327279,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.989828773217994,
+        "unmet_kwh": 0.0,
+        "objective": 17.989828773217994,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 138.20692808459802,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.151789518414915,
+        "unmet_kwh": 0.0,
+        "objective": 11.151789518414915,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 101.19150612483863,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 22.717309815880466,
+        "unmet_kwh": 0.0,
+        "objective": 22.717309815880466,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 191.83679635135718,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.855167595477312,
+        "unmet_kwh": 0.0,
+        "objective": 13.855167595477312,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.621619225304208,
+        "energy_delivered_kwh": 135.59318734247887,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.5928957910364,
+        "unmet_kwh": 0.0,
+        "objective": 17.5928957910364,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 132.52009653264102,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 15.43720673379477,
+        "unmet_kwh": 0.0,
+        "objective": 15.43720673379477,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.861079829726354,
+        "energy_delivered_kwh": 126.2469144337619,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.82426486948563,
+        "unmet_kwh": 0.0,
+        "objective": 17.82426486948563,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.140208199955623,
+        "energy_delivered_kwh": 161.04595937851857,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.973819069636257,
+        "unmet_kwh": 0.0,
+        "objective": 13.973819069636257,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 117.2536156400434,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.853054663524066,
+        "unmet_kwh": 0.0,
+        "objective": 13.853054663524066,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.7476570288433,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.854061850936215,
+        "unmet_kwh": 0.0,
+        "objective": 11.854061850936215,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 95.52892319728005,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.245282386466956,
+        "unmet_kwh": 0.0,
+        "objective": 12.245282386466956,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 106.6291025579165,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 13.872415308530949,
+        "unmet_kwh": 0.0,
+        "objective": 13.872415308530949,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.25439921602902,
+        "energy_delivered_kwh": 113.73090536635524,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 11.066833206846724,
+        "unmet_kwh": 0.0,
+        "objective": 11.066833206846724,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.27766100106693,
+        "energy_delivered_kwh": 88.36146426861723,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.673920115304462,
+        "unmet_kwh": 0.0,
+        "objective": 12.673920115304462,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 12.320020159425896,
+        "energy_delivered_kwh": 112.88706594733496,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 12.15261185252562,
+        "unmet_kwh": 0.0,
+        "objective": 12.15261185252562,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 81.17328783416869,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.235853785524599,
+        "unmet_kwh": 0.0,
+        "objective": 11.235853785524599,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 129.655059368786,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.25194426102585,
+        "unmet_kwh": 0.0,
+        "objective": 16.25194426102585,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 128.18929378947317,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.838211827918201,
+        "unmet_kwh": 0.0,
+        "objective": 13.838211827918201,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 121.88435206905952,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 8.493133563202665,
+        "unmet_kwh": 0.0,
+        "objective": 8.493133563202665,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 73.6288300826956,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.192145054835505,
+        "unmet_kwh": 0.0,
+        "objective": 14.192145054835505,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.00855763872582,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.146953678575839,
+        "unmet_kwh": 0.0,
+        "objective": 9.146953678575839,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 16.152951471438836,
+        "energy_delivered_kwh": 85.61090006240354,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 18.180057021084536,
+        "unmet_kwh": 0.0,
+        "objective": 18.180057021084536,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 142.5273563421788,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.555473175443222,
+        "unmet_kwh": 0.0,
+        "objective": 16.555473175443222,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 127.23931466447576,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 9.412639542901498,
+        "unmet_kwh": 0.0,
+        "objective": 9.412639542901498,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 85.45522421659379,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 15.476171568884466,
+        "unmet_kwh": 0.0,
+        "objective": 15.476171568884466,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 28.468291272139542,
+        "energy_delivered_kwh": 113.99569672162806,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 16.800522283550897,
+        "unmet_kwh": 0.0,
+        "objective": 16.800522283550897,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 119.20466627930193,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 11.565403750671628,
+        "unmet_kwh": 0.0,
+        "objective": 11.565403750671628,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 96.73481057178257,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.11888704156463,
+        "unmet_kwh": 0.0,
+        "objective": 10.11888704156463,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 107.35202975558158,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.52029422614676,
+        "unmet_kwh": 0.0,
+        "objective": 11.52029422614676,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 12.888435771255725,
+        "energy_delivered_kwh": 101.01123426334942,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 11.578727559439521,
+        "unmet_kwh": 0.0,
+        "objective": 11.578727559439521,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 112.52522496189265,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 14.709402210574961,
+        "unmet_kwh": 0.0,
+        "objective": 14.709402210574961,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 18.92697283564144,
+        "energy_delivered_kwh": 106.16882890244226,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 12.357711733243473,
+        "unmet_kwh": 0.0,
+        "objective": 12.357711733243473,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 17.530549758781376,
+        "energy_delivered_kwh": 97.44609951874382,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 10.100675562426844,
+        "unmet_kwh": 0.0,
+        "objective": 10.100675562426844,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 79.58671608780826,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.552730283152911,
+        "unmet_kwh": 0.0,
+        "objective": 10.552730283152911,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 113.66612931160418,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 8.332214751075472,
+        "unmet_kwh": 0.0,
+        "objective": 8.332214751075472,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.22232202362867,
+        "energy_delivered_kwh": 77.40962570546704,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 19.42264664879751,
+        "unmet_kwh": 0.0,
+        "objective": 19.42264664879751,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 141.71482355591615,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 15.214174211164254,
+        "unmet_kwh": 0.0,
+        "objective": 15.214174211164254,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 108.65421667033975,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.09701635571761,
+        "unmet_kwh": 0.0,
+        "objective": 7.09701635571761,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.358635992074888,
+        "energy_delivered_kwh": 55.907998043786264,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 20.80521324829607,
+        "unmet_kwh": 0.0,
+        "objective": 20.80521324829607,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.2539889655542,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 15.454858997291474,
+        "unmet_kwh": 0.0,
+        "objective": 15.454858997291474,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.52550243759015,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 7.218398609522621,
+        "unmet_kwh": 0.0,
+        "objective": 7.218398609522621,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 66.57132588916367,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.61218533712692,
+        "unmet_kwh": 0.0,
+        "objective": 18.61218533712692,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 133.04146553004884,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 12.683927607229238,
+        "unmet_kwh": 0.0,
+        "objective": 12.683927607229238,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 26.961978736068147,
+        "energy_delivered_kwh": 100.6994306363201,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.332133359928793,
+        "unmet_kwh": 0.0,
+        "objective": 13.332133359928793,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 143.3495751041086,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 19.057042466763008,
+        "unmet_kwh": 0.0,
+        "objective": 19.057042466763008,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 154.32988564098034,
+        "n_cars": 8,
+        "n_fully_charged": 8
+      },
+      {
+        "cost": 15.164524033246824,
+        "unmet_kwh": 0.0,
+        "objective": 15.164524033246824,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 148.8951084524057,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 16.171769102940612,
+        "unmet_kwh": 0.0,
+        "objective": 16.171769102940612,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 120.41036620640175,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 17.856390973243556,
+        "unmet_kwh": 0.0,
+        "objective": 17.856390973243556,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 27.61386208822249,
+        "energy_delivered_kwh": 114.91216059715512,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 12.943581298835534,
+        "unmet_kwh": 0.0,
+        "objective": 12.943581298835534,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 103.9346487488261,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 13.589996163296316,
+        "unmet_kwh": 0.0,
+        "objective": 13.589996163296316,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 116.25911534511238,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 17.34549447168819,
+        "unmet_kwh": 0.0,
+        "objective": 17.34549447168819,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 117.56945047520232,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 13.810965731751415,
+        "unmet_kwh": 0.0,
+        "objective": 13.810965731751415,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 132.52270933316848,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      },
+      {
+        "cost": 10.865270513668133,
+        "unmet_kwh": 0.0,
+        "objective": 10.865270513668133,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 22.0,
+        "energy_delivered_kwh": 90.37890811912195,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 11.737988242093904,
+        "unmet_kwh": 0.0,
+        "objective": 11.737988242093904,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 21.59614172853769,
+        "energy_delivered_kwh": 98.05977289677116,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.415362272003499,
+        "unmet_kwh": 0.0,
+        "objective": 9.415362272003499,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 81.77857175670162,
+        "n_cars": 4,
+        "n_fully_charged": 4
+      },
+      {
+        "cost": 8.313831835354982,
+        "unmet_kwh": 0.0,
+        "objective": 8.313831835354982,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 15.738499968086666,
+        "energy_delivered_kwh": 76.79017737228381,
+        "n_cars": 5,
+        "n_fully_charged": 5
+      },
+      {
+        "cost": 18.71144028357685,
+        "unmet_kwh": 0.0,
+        "objective": 18.71144028357685,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 30.0,
+        "energy_delivered_kwh": 151.77732589356594,
+        "n_cars": 7,
+        "n_fully_charged": 7
+      },
+      {
+        "cost": 9.0834739922382,
+        "unmet_kwh": 0.0,
+        "objective": 9.0834739922382,
+        "pct_fully_charged": 100.0,
+        "peak_load_kw": 11.0,
+        "energy_delivered_kwh": 70.17710042962607,
+        "n_cars": 6,
+        "n_fully_charged": 6
+      }
+    ]
+  },
+  "summary": {
+    "asap": {
+      "cost": {
+        "mean": 16.824286536478517,
+        "ci95_low": 15.904646398787039,
+        "ci95_high": 17.743926674169998,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "objective": {
+        "mean": 16.824286536478517,
+        "ci95_low": 15.904646398787039,
+        "ci95_high": 17.743926674169998,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 100.0,
+        "ci95_low": 100.0,
+        "ci95_high": 100.0,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 20.593284561394363,
+        "ci95_low": 19.484787652888777,
+        "ci95_high": 21.70178146989995,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      }
+    },
+    "cheapest": {
+      "cost": {
+        "mean": 13.702618007341032,
+        "ci95_low": 12.971197372977706,
+        "ci95_high": 14.434038641704358,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.0016704345422967394,
+        "ci95_low": -0.00160361716060487,
+        "ci95_high": 0.004944486245198349,
+        "n": 100
+      },
+      "objective": {
+        "mean": 13.70428844188333,
+        "ci95_low": 12.972805463935265,
+        "ci95_high": 14.435771419831395,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 99.83333333333331,
+        "ci95_low": 99.50666666666665,
+        "ci95_high": 100.15999999999998,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 21.732547185995806,
+        "ci95_low": 20.740362779601043,
+        "ci95_high": 22.72473159239057,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": 18.00533988917877,
+        "ci95_low": 16.342328560990833,
+        "ci95_high": 19.66835121736671,
+        "n": 100
+      }
+    },
+    "edf": {
+      "cost": {
+        "mean": 16.823488809368826,
+        "ci95_low": 15.904162981042587,
+        "ci95_high": 17.742814637695062,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "objective": {
+        "mean": 16.823488809368826,
+        "ci95_low": 15.904162981042587,
+        "ci95_high": 17.742814637695062,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 100.0,
+        "ci95_low": 100.0,
+        "ci95_high": 100.0,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 20.593284561394363,
+        "ci95_low": 19.484787652888777,
+        "ci95_high": 21.70178146989995,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": 0.0014582000614722932,
+        "ci95_low": -0.01227106128470909,
+        "ci95_high": 0.015187461407653674,
+        "n": 100
+      }
+    },
+    "ppo": {
+      "cost": {
+        "mean": 16.761503635527855,
+        "ci95_low": 15.854875332556606,
+        "ci95_high": 17.668131938499105,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.07032888689534358,
+        "ci95_low": -0.007880857168415606,
+        "ci95_high": 0.14853863095910277,
+        "n": 100
+      },
+      "objective": {
+        "mean": 16.831832522423202,
+        "ci95_low": 15.915874116402527,
+        "ci95_high": 17.747790928443877,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 99.14761904761905,
+        "ci95_low": 98.40707062948829,
+        "ci95_high": 99.8881674657498,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 19.75755641833838,
+        "ci95_low": 18.700739239150217,
+        "ci95_high": 20.81437359752654,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": -0.08810433283201718,
+        "ci95_low": -0.45182668751129806,
+        "ci95_high": 0.2756180218472637,
+        "n": 100
+      }
+    },
+    "oracle": {
+      "cost": {
+        "mean": 13.692065810264303,
+        "ci95_low": 12.961002679632204,
+        "ci95_high": 14.423128940896403,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 100
+      },
+      "objective": {
+        "mean": 13.692065810264303,
+        "ci95_low": 12.961002679632204,
+        "ci95_high": 14.423128940896403,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 100.0,
+        "ci95_low": 100.0,
+        "ci95_high": 100.0,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 21.732547185995806,
+        "ci95_low": 20.740362779601043,
+        "ci95_high": 22.72473159239057,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": 18.071964647824363,
+        "ci95_low": 16.4022344986192,
+        "ci95_high": 19.741694797029524,
+        "n": 100
+      }
+    }
+  },
+  "honest_notes": [
+    "Prices and car sessions are synthetic.",
+    "Oracle sees the full day offline \u2014 treat it as an upper bound only.",
+    "PPO beat Cheapest-hours on 0 of 100 test days (objective).",
+    "PPO beat ASAP on 32 of 100 test days (objective)."
+  ]
+}
