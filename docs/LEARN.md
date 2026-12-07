@@ -135,16 +135,19 @@ Keyboard: skip link, focus rings, range sliders, and buttons are usable without 
 
 ---
 
-## How to run what exists today (Phase 5)
+## Phase 6 — telling the story without spinning it
+
+Interviewers care whether you can explain **why PPO lost** as clearly as a win. Use [INTERVIEW_QA.md](INTERVIEW_QA.md). The Definition of Done is: tests green, Docker runs pytest, dashboard builds from JSON only, and you can walk every module in your own words.
+
+---
+
+## How to run the finished project
 
 ```bash
-# Python side
 pip install -e ".[dev]"
 pytest
-python -m chargewise.export_dashboard
+ruff check src tests
+bash scripts/run_all.sh   # train + evaluate + export (slow; needs GPU-less CPU time)
 
-# Dashboard
-cd dashboard
-npm install
-npm run dev
+cd dashboard && npm install && npm run dev
 ```

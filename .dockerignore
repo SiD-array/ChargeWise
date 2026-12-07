@@ -1,0 +1,16 @@
+.venv/
+venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+.git/
+.github/
+dashboard/node_modules/
+dashboard/dist/
+results/models/
+results/tb_logs/
+*.pt
+*.pth
+.cursor/
+Agent transcripts/
+**/.DS_Store

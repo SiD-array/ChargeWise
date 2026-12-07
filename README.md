@@ -1,26 +1,17 @@
 # ChargeWise
 
-**Reinforcement learning for smart EV charging** — schedule when cars charge to cut electricity cost without leaving anyone short of energy before departure.
+**Reinforcement learning for smart EV charging** — schedule when cars charge to cut electricity cost without leaving cars short before departure.
 
-> **Synthetic data by default.** Electricity prices and car sessions are generated for reproducible experiments. Results shown in this README and the dashboard come from actual evaluation runs (`results/*.json`), never hard-coded.
+> **Synthetic data by default.** Prices and car sessions are generated. Every number in this README and the dashboard comes from actual runs (`results/*.json` → `dashboard/public/data/`), never hard-coded.
+
+**Repo:** [github.com/SiD-array/ChargeWise](https://github.com/SiD-array/ChargeWise)  
+**Live dashboard:** _deploy from `dashboard/` to Vercel (see below)_ — until then run `npm run dev` locally.
 
 ## Why this exists
 
-Hourly electricity prices change, and charging stations have a site-wide power limit. Deciding *when* each car charges is a scheduling / resource-allocation problem — the same family of decisions RL is used for in industry (including manufacturing). ChargeWise is a small, honest, portfolio-ready version of that idea with an interactive dashboard anyone can explore.
+Hourly electricity prices change, and stations have a site-wide power limit. Deciding *when* each car charges is a scheduling / resource-allocation problem — the same family of decisions RL is used for in industry. ChargeWise is a small, **honest**, portfolio-ready version with an interactive dashboard.
 
-## Status
-
-| Phase | Description | Status |
-|-------|-------------|--------|
-| 0 | Repo scaffold, config, CI, docs stub | done |
-| 1 | Prices, sessions, Gymnasium environment | done |
-| 2 | Baselines + Oracle LP + metrics | done |
-| 3 | PPO training + 100-day evaluation | done |
-| 4 | Dashboard data export | done |
-| 5 | Interactive React dashboard | done |
-| 6 | Polish, Docker, deploy, interview Q&A | pending |
-
-## Concept (preview)
+## Concept
 
 ```mermaid
 flowchart LR
@@ -37,28 +28,32 @@ flowchart LR
   Agent[PPO / heuristics / Oracle] --> A
 ```
 
-## Methods compared
+- **4 ports**, **11 kW** each, **30 kW** site limit (binding).
+- **Synthetic** day-ahead prices + 1–2 non-overlapping sessions per port.
+- Methods: ASAP · Cheapest-hours · EDF · PPO · Oracle (offline LP, **unfair upper bound**).
 
-1. **ASAP** — charge as soon as a car arrives  
-2. **Cheapest-hours** — fill the cheapest hours before departure  
-3. **EDF** — earliest deadline first under the site power limit  
-4. **Oracle** — offline LP upper bound (not a fair competitor; labeled as such)  
-5. **PPO** — Stable-Baselines3 agent trained on synthetic days  
+## Results (100 synthetic test days)
 
-## Quick start (after Phase 0)
+From `results/summary.json`. Objective = electricity cost + `unmet_penalty`×unmet kWh (`unmet_penalty=1.0`).
 
-Requires **Python 3.11** (not 3.12+ for pinned torch/SB3 wheels on Windows).
+| Method | Objective mean (95% CI) | Unmet kWh mean | % saving vs ASAP |
+|--------|-------------------------|----------------|------------------|
+| ASAP | 16.82 [15.90, 17.74] | 0.00 | 0% |
+| Cheapest-hours | 13.70 [12.97, 14.44] | ~0.00 | ~18.0% |
+| EDF | 16.82 [15.90, 17.74] | 0.00 | ~0% |
+| **PPO** | **16.83 [15.92, 17.75]** | **0.07** | **~0%** |
+| Oracle (unfair) | 13.69 [12.96, 14.42] | 0.00 | ~18.1% |
+
+**Honest takeaway:** After 500k PPO steps (plus a short tune), the learned policy roughly matches ASAP/EDF and **does not beat cheapest-hours on any of 100 days (0/100)**. Cheapest ≈ Oracle. Ablation: low unmet penalty → more unmet energy than high penalty (`results/learning_curve.json`).
+
+## Quick start
+
+Requires **Python 3.11**.
 
 ```bash
-# Prefer the 3.11 launcher on Windows if multiple Pythons are installed:
-py -3.11 -m venv .venv
-# macOS / Linux (with python3.11 on PATH):
-# python3.11 -m venv .venv
-
-# Windows
-.venv\Scripts\activate
-# macOS / Linux
-source .venv/bin/activate
+py -3.11 -m venv .venv          # or: python3.11 -m venv .venv
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
 
 pip install -r requirements.txt
 pip install -e ".[dev]"
@@ -67,53 +62,58 @@ pytest
 ruff check src tests
 ```
 
-Full pipeline (train → evaluate → export dashboard data) will live in `scripts/run_all.sh` after later phases.
+### Full pipeline (train → evaluate → export)
 
-## Project layout
+```bash
+# macOS / Linux / Git Bash
+bash scripts/run_all.sh
 
-```
-chargewise/
-  config/default.yaml       # seeds, station limits, reward, train/eval
-  src/chargewise/           # environment, baselines, train, evaluate, export
-  tests/
-  results/                  # generated metrics & schedules (committed)
-  dashboard/                # Vite + React + TypeScript (Phase 5)
-  docs/LEARN.md             # plain-English RL primer
-  docs/INTERVIEW_QA.md      # interview prep (Phase 6)
+# Or step by step (any OS):
+python -m chargewise.train
+python -m chargewise.evaluate
+python -m chargewise.export_dashboard
 ```
 
-## Results
-
-**Synthetic** prices and sessions. Numbers from actual runs (`results/summary.json`, 100 fixed test days). **Oracle is an offline upper bound**, not a fair competitor.
-
-| Method | Objective mean (95% CI) | Unmet kWh mean | % saving vs ASAP |
-|--------|-------------------------|----------------|------------------|
-| ASAP | 16.82 [15.90, 17.74] | 0.00 | 0% |
-| Cheapest-hours | 13.70 [12.97, 14.44] | ~0.00 | ~18.0% |
-| EDF | 16.82 [15.90, 17.74] | 0.00 | ~0% |
-| **PPO** | **16.83 [15.92, 17.75]** | **0.07** | **~0% (does not beat ASAP)** |
-| Oracle (unfair) | 13.69 [12.96, 14.42] | 0.00 | ~18.1% |
-
-**Honest takeaway:** After 500k PPO steps (and a short hyperparameter tune), the learned policy roughly matches ASAP/EDF on objective and **does not beat the cheapest-hours heuristic** on any of the 100 test days (0/100). Cheapest ≈ Oracle here. Ablation (`results/learning_curve.json`): training with a **low** unmet penalty leaves more unmet energy than training with a **high** penalty.
-
-Objective = electricity cost + `unmet_penalty` × unmet kWh. Regenerate with `python -m chargewise.train` then `python -m chargewise.evaluate`.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
-
-## Dashboard
-
-Interactive static site (Vite + React + TypeScript). **All numbers load from** `dashboard/public/data/*.json` — nothing is hard-coded.
+### Dashboard
 
 ```bash
 cd dashboard
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # production build in dashboard/dist
+npm run build
 ```
 
-## Learn more
+### Docker
 
-- [docs/LEARN.md](docs/LEARN.md) — RL concepts for this project  
-- Live dashboard — _link added after Vercel deploy (Phase 6)_
+```bash
+docker build -t chargewise .
+docker run --rm chargewise        # runs pytest
+```
+
+### Deploy dashboard to Vercel
+
+See [docs/DEPLOY_VERCEL.md](docs/DEPLOY_VERCEL.md). Short version: import the GitHub repo on Vercel, set **Root Directory** to `dashboard`, build `npm run build`, output `dist`. Then paste the live URL into the top of this README.
+
+## Project layout
+
+```
+config/default.yaml
+src/chargewise/     # prices, sessions, env, baselines, oracle, train, evaluate, export
+tests/
+results/            # committed metrics, schedules, learning curve
+dashboard/          # Vite + React + TS + Tailwind + ECharts
+docs/LEARN.md
+docs/INTERVIEW_QA.md
+scripts/run_all.sh
+Dockerfile
+.github/workflows/ci.yml
+```
+
+## Docs
+
+- [docs/LEARN.md](docs/LEARN.md) — plain-English RL primer for this project  
+- [docs/INTERVIEW_QA.md](docs/INTERVIEW_QA.md) — 15 interview questions with honest answers  
+
+## License
+
+MIT — see [LICENSE](LICENSE).
