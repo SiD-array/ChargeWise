@@ -1,0 +1,96 @@
+# ChargeWise
+
+**Reinforcement learning for smart EV charging** — schedule when cars charge to cut electricity cost without leaving anyone short of energy before departure.
+
+> **Synthetic data by default.** Electricity prices and car sessions are generated for reproducible experiments. Results shown in this README and the dashboard come from actual evaluation runs (`results/*.json`), never hard-coded.
+
+## Why this exists
+
+Hourly electricity prices change, and charging stations have a site-wide power limit. Deciding *when* each car charges is a scheduling / resource-allocation problem — the same family of decisions RL is used for in industry (including manufacturing). ChargeWise is a small, honest, portfolio-ready version of that idea with an interactive dashboard anyone can explore.
+
+## Status
+
+| Phase | Description | Status |
+|-------|-------------|--------|
+| 0 | Repo scaffold, config, CI, docs stub | done |
+| 1 | Prices, sessions, Gymnasium environment | pending |
+| 2 | Baselines + Oracle LP + metrics | pending |
+| 3 | PPO training + 100-day evaluation | pending |
+| 4 | Dashboard data export | pending |
+| 5 | Interactive React dashboard | pending |
+| 6 | Polish, Docker, deploy, interview Q&A | pending |
+
+## Concept (preview)
+
+```mermaid
+flowchart LR
+  subgraph Day["One day = 24 hourly steps"]
+    P[Day-ahead prices]
+    S[Car sessions on 4 ports]
+    A[Action: off / 50% / 100% per port]
+    R[Reward: -cost - unmet penalty]
+  end
+  P --> Env[ChargeWise Env]
+  S --> Env
+  Env --> A
+  A --> R
+  Agent[PPO / heuristics / Oracle] --> A
+```
+
+## Methods compared
+
+1. **ASAP** — charge as soon as a car arrives  
+2. **Cheapest-hours** — fill the cheapest hours before departure  
+3. **EDF** — earliest deadline first under the site power limit  
+4. **Oracle** — offline LP upper bound (not a fair competitor; labeled as such)  
+5. **PPO** — Stable-Baselines3 agent trained on synthetic days  
+
+## Quick start (after Phase 0)
+
+Requires **Python 3.11** (not 3.12+ for pinned torch/SB3 wheels on Windows).
+
+```bash
+# Prefer the 3.11 launcher on Windows if multiple Pythons are installed:
+py -3.11 -m venv .venv
+# macOS / Linux (with python3.11 on PATH):
+# python3.11 -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+# macOS / Linux
+source .venv/bin/activate
+
+pip install -r requirements.txt
+pip install -e ".[dev]"
+
+pytest
+ruff check src tests
+```
+
+Full pipeline (train → evaluate → export dashboard data) will live in `scripts/run_all.sh` after later phases.
+
+## Project layout
+
+```
+chargewise/
+  config/default.yaml       # seeds, station limits, reward, train/eval
+  src/chargewise/           # environment, baselines, train, evaluate, export
+  tests/
+  results/                  # generated metrics & schedules (committed)
+  dashboard/                # Vite + React + TypeScript (Phase 5)
+  docs/LEARN.md             # plain-English RL primer
+  docs/INTERVIEW_QA.md      # interview prep (Phase 6)
+```
+
+## Results
+
+_Results table will be generated from `results/summary.json` after Phase 3 evaluation. No fabricated numbers._
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+## Learn more
+
+- [docs/LEARN.md](docs/LEARN.md) — RL concepts for this project  
+- Live dashboard — _link added after Vercel deploy (Phase 6)_

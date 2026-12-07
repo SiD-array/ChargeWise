@@ -1,0 +1,15 @@
+---
+description: ChargeWise project rules — honesty, phases, teaching, quality bar
+alwaysApply: true
+---
+
+# ChargeWise Project Rules
+
+1. **Honesty first.** Never fabricate, hard-code, or "round up" any result. Every number in the README, the dashboard, and the docs must be generated from files produced by actual runs (`results/*.json`). If the RL agent loses to a simple heuristic, say so plainly. That is an acceptable, credible result.
+2. **Label synthetic data as synthetic.** The default electricity prices and car sessions are generated. Say so in the README and on the dashboard.
+3. **Teach me as you build.** After each phase, give me: (a) a plain-English explanation of what was built and why, (b) the 3 concepts I must understand, (c) the exact commands to run it. Write docstrings and short comments for any non-obvious logic. Keep modules small (about 200 lines or fewer), use type hints.
+4. **Work phase by phase.** At the end of each phase, run the tests, commit with a descriptive message, show me a summary, and **stop and wait for my "continue"**.
+5. **Reproducible.** Fixed seeds, YAML config, pinned dependencies, deterministic evaluation days. Train days and test days must be separate.
+6. **Quality bar.** `pytest` passing (at least 15 meaningful tests), `ruff` clean, GitHub Actions CI, Dockerfile. Many small, meaningful commits (not a single commit).
+7. **Ask before big decisions** that change scope. Otherwise choose sensible defaults and document them.
+8. **Time-box.** If something is taking too long, simplify and tell me. A working, honest, smaller project beats a broken ambitious one.

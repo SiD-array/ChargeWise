@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.log
+
+# ML artifacts (keep results/*.json committed; ignore large model weights)
+results/models/
+*.zip
+*.pt
+*.pth
+tb_logs/
+tensorboard/
+
+# Node / dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.env*
+dashboard/.vercel/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# Local secrets
+*.pem
+credentials.json

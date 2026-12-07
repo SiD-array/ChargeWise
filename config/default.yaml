@@ -1,0 +1,77 @@
+# ChargeWise default configuration
+# All knobs for the EV charging environment, training, and evaluation.
+
+seed: 42
+
+station:
+  n_ports: 4
+  max_rate_kw: 11.0          # per-port maximum charge rate
+  station_limit_kw: 30.0     # site-wide power cap (< 4 * 11)
+
+session:
+  arrival_hour_min: 0
+  arrival_hour_max: 20
+  dwell_hours_min: 2
+  dwell_hours_max: 12
+  energy_kwh_min: 5.0
+  energy_kwh_max: 40.0
+  energy_feasibility_factor: 0.9   # E <= factor * max_rate * dwell
+  sessions_per_port_min: 1
+  sessions_per_port_max: 2
+
+prices:
+  # Synthetic day-ahead prices ($/kWh). Labeled synthetic everywhere.
+  base_night: 0.08
+  base_day: 0.14
+  morning_bump: 0.04
+  evening_peak: 0.12
+  noise_std: 0.015
+  spike_prob: 0.04
+  spike_magnitude: 0.25
+  # Optional real CSV adapter (stretch; off by default)
+  use_real_csv: false
+  real_csv_path: null
+
+reward:
+  # Unmet penalty ($/kWh) must exceed typical prices so the agent prefers
+  # finishing charge over chasing cheap hours that leave cars short.
+  unmet_penalty: 1.0
+
+action:
+  # MultiDiscrete([3]*n_ports): 0=off, 1=50%, 2=100% of max_rate
+  levels: [0.0, 0.5, 1.0]
+
+training:
+  algo: ppo
+  total_timesteps: 300_000
+  n_envs: 8
+  learning_rate: 3.0e-4
+  seed: 42
+  # Separate seed space from evaluation
+  train_day_seed_offset: 10_000
+  model_dir: results/models
+  log_dir: results/tb_logs
+  learning_curve_path: results/learning_curve.json
+
+ablation:
+  unmet_penalty_low: 0.3
+  unmet_penalty_high: 1.0
+
+evaluation:
+  n_test_days: 100
+  # Test seeds are independent of training day seeds
+  test_seed_start: 1_000_000
+  results_dir: results
+  summary_path: results/summary.json
+  per_day_path: results/per_day.json
+  schedules_dir: results/schedules
+
+export:
+  dashboard_data_dir: dashboard/public/data
+
+methods:
+  - asap
+  - cheapest
+  - edf
+  - ppo
+  - oracle
