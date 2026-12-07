@@ -5,7 +5,7 @@
 > **Synthetic data by default.** Prices and car sessions are generated. Every number in this README and the dashboard comes from actual runs (`results/*.json` → `dashboard/public/data/`), never hard-coded.
 
 **Repo:** [github.com/SiD-array/ChargeWise](https://github.com/SiD-array/ChargeWise)  
-**Live dashboard:** _deploy from `dashboard/` to Vercel (see below)_ — until then run `npm run dev` locally.
+**Live dashboard:** [https://dashboard-8vgh.vercel.app/](https://dashboard-8vgh.vercel.app/)
 
 ## Why this exists
 
@@ -85,10 +85,14 @@ npm run build
 
 ### Docker
 
+The image installs **CPU-only** PyTorch (much smaller than the CUDA wheel). Make sure Docker Desktop is running, then:
+
 ```bash
 docker build -t chargewise .
 docker run --rm chargewise        # runs pytest
 ```
+
+If the build fails with a download timeout, retry the same `docker build` command — pip will resume what it can.
 
 ### Deploy dashboard to Vercel
 
