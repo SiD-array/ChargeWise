@@ -14,7 +14,7 @@ Hourly electricity prices change, and charging stations have a site-wide power l
 |-------|-------------|--------|
 | 0 | Repo scaffold, config, CI, docs stub | done |
 | 1 | Prices, sessions, Gymnasium environment | done |
-| 2 | Baselines + Oracle LP + metrics | pending |
+| 2 | Baselines + Oracle LP + metrics | done |
 | 3 | PPO training + 100-day evaluation | pending |
 | 4 | Dashboard data export | pending |
 | 5 | Interactive React dashboard | pending |
@@ -84,7 +84,16 @@ chargewise/
 
 ## Results
 
-_Results table will be generated from `results/summary.json` after Phase 3 evaluation. No fabricated numbers._
+**Synthetic** prices and sessions. Numbers below are from an actual run of `python -m chargewise.evaluate` on **100 fixed test days** (`results/summary.json`). PPO lands in Phase 3. **Oracle is an offline upper bound**, not a fair competitor.
+
+| Method | Objective mean (95% CI) | Cost mean | Unmet kWh mean | % saving vs ASAP |
+|--------|-------------------------|-----------|----------------|------------------|
+| ASAP | 16.82 [15.90, 17.74] | 16.82 | 0.00 | 0% |
+| Cheapest-hours | 13.70 [12.97, 14.44] | 13.70 | ~0.00 | ~18.5% |
+| EDF | 16.82 [15.90, 17.74] | 16.82 | 0.00 | ~0% |
+| Oracle (unfair) | 13.69 [12.96, 14.42] | 13.69 | 0.00 | ~18.6% |
+
+Objective = electricity cost + `unmet_penalty` × unmet kWh. Re-run evaluation anytime to regenerate these files.
 
 ## License
 

@@ -86,16 +86,29 @@ Because `unmet_penalty` (default $1/kWh) is much higher than typical prices (~$0
 
 ---
 
-## How to run what exists today (Phase 1)
+## Phase 2 — baselines, oracle, and fair scoring
+
+Before trusting a learned policy, compare it to strategies you can explain:
+
+| Method | Idea | Fair? |
+|--------|------|-------|
+| **ASAP** | Charge flat-out from arrival | Yes — simple heuristic |
+| **Cheapest-hours** | Fill each car's cheapest dwell hours | Yes — may clash on the site limit |
+| **EDF** | Under the 30 kW cap, serve earliest departures first | Yes |
+| **Oracle** | Linear program that sees the whole day | **No** — offline upper bound only |
+
+**Metrics (per day):** electricity `cost`, `unmet_kwh`, `objective = cost + unmet_penalty * unmet`, `% cars fully charged`, `peak_load_kw`.  
+Over many days we report **mean ± 95% CI**, and **% saving vs ASAP** on the objective.
+
+---
+
+## How to run what exists today (Phase 2)
 
 ```bash
 pip install -e ".[dev]"
 pytest
 ruff check src tests
+python -m chargewise.evaluate
 ```
 
-Quick env smoke check:
-
-```bash
-python -c "from chargewise.env import ChargingEnv; e=ChargingEnv(); o,i=e.reset(seed=0); print(i['sessions'][:1], i['prices'][:4])"
-```
+`python -m chargewise.evaluate` writes `results/summary.json`, `results/per_day.json`, and per-method schedules (heuristics + oracle; PPO comes in Phase 3).
