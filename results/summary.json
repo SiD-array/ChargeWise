@@ -3,6 +3,7 @@
     "asap",
     "cheapest",
     "edf",
+    "ppo",
     "oracle"
   ],
   "n_days": 100,
@@ -123,6 +124,44 @@
         "n": 100
       }
     },
+    "ppo": {
+      "cost": {
+        "mean": 16.761503635527855,
+        "ci95_low": 15.854875332556606,
+        "ci95_high": 17.668131938499105,
+        "n": 100
+      },
+      "unmet_kwh": {
+        "mean": 0.07032888689534358,
+        "ci95_low": -0.007880857168415606,
+        "ci95_high": 0.14853863095910277,
+        "n": 100
+      },
+      "objective": {
+        "mean": 16.831832522423202,
+        "ci95_low": 15.915874116402527,
+        "ci95_high": 17.747790928443877,
+        "n": 100
+      },
+      "pct_fully_charged": {
+        "mean": 99.14761904761905,
+        "ci95_low": 98.40707062948829,
+        "ci95_high": 99.8881674657498,
+        "n": 100
+      },
+      "peak_load_kw": {
+        "mean": 19.75755641833838,
+        "ci95_low": 18.700739239150217,
+        "ci95_high": 20.81437359752654,
+        "n": 100
+      },
+      "pct_saving_vs_asap": {
+        "mean": -0.08810433283201718,
+        "ci95_low": -0.45182668751129806,
+        "ci95_high": 0.2756180218472637,
+        "n": 100
+      }
+    },
     "oracle": {
       "cost": {
         "mean": 13.692065810264303,
@@ -162,5 +201,11 @@
       }
     }
   },
+  "honest_notes": [
+    "Prices and car sessions are synthetic.",
+    "Oracle sees the full day offline \u2014 treat it as an upper bound only.",
+    "PPO beat Cheapest-hours on 0 of 100 test days (objective).",
+    "PPO beat ASAP on 32 of 100 test days (objective)."
+  ],
   "note": "Synthetic prices and sessions. Oracle is an offline upper bound."
 }

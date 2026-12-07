@@ -102,13 +102,27 @@ Over many days we report **mean ± 95% CI**, and **% saving vs ASAP** on the obj
 
 ---
 
-## How to run what exists today (Phase 2)
+## Phase 3 — PPO in plain English
+
+**PPO** (Proximal Policy Optimization) is an on-policy RL algorithm: the agent acts, collects a batch of experience, then nudges its neural-net policy in a direction that improves expected return — but only a little (“proximal”), so training stays stable.
+
+In ChargeWise:
+
+- **Policy input** = observation (hour, prices, per-port remaining energy / time left).
+- **Policy output** = discrete charge level per port (off / 50% / 100%).
+- **Learning curve** = mean episode reward vs training steps (`results/learning_curve.json`).
+- **Ablation** = retrain with a lower vs higher `unmet_penalty` to see the cost-vs-completion trade-off.
+
+**Why RL might lose to a heuristic here:** the cheapest-hours rule *directly* uses the day-ahead prices with a global greedy plan. PPO must discover that behavior from trial-and-error under a harsh unmet penalty, with only discrete actions. That is a real outcome worth reporting, not a failure of honesty.
+
+---
+
+## How to run what exists today (Phase 3)
 
 ```bash
 pip install -e ".[dev]"
 pytest
 ruff check src tests
-python -m chargewise.evaluate
+python -m chargewise.train      # PPO + unmet_penalty ablation
+python -m chargewise.evaluate  # all methods on 100 test days
 ```
-
-`python -m chargewise.evaluate` writes `results/summary.json`, `results/per_day.json`, and per-method schedules (heuristics + oracle; PPO comes in Phase 3).

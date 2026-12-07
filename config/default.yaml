@@ -43,9 +43,14 @@ action:
 
 training:
   algo: ppo
-  total_timesteps: 300_000
+  # Final shipped run used 500k after a short tune (PPO still did not beat Cheapest).
+  total_timesteps: 500_000
   n_envs: 8
-  learning_rate: 3.0e-4
+  learning_rate: 1.0e-4
+  n_steps: 512
+  batch_size: 512
+  ent_coef: 0.01
+  gamma: 0.995
   seed: 42
   # Separate seed space from evaluation
   train_day_seed_offset: 10_000

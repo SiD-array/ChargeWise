@@ -15,7 +15,7 @@ Hourly electricity prices change, and charging stations have a site-wide power l
 | 0 | Repo scaffold, config, CI, docs stub | done |
 | 1 | Prices, sessions, Gymnasium environment | done |
 | 2 | Baselines + Oracle LP + metrics | done |
-| 3 | PPO training + 100-day evaluation | pending |
+| 3 | PPO training + 100-day evaluation | done |
 | 4 | Dashboard data export | pending |
 | 5 | Interactive React dashboard | pending |
 | 6 | Polish, Docker, deploy, interview Q&A | pending |
@@ -84,16 +84,19 @@ chargewise/
 
 ## Results
 
-**Synthetic** prices and sessions. Numbers below are from an actual run of `python -m chargewise.evaluate` on **100 fixed test days** (`results/summary.json`). PPO lands in Phase 3. **Oracle is an offline upper bound**, not a fair competitor.
+**Synthetic** prices and sessions. Numbers from actual runs (`results/summary.json`, 100 fixed test days). **Oracle is an offline upper bound**, not a fair competitor.
 
-| Method | Objective mean (95% CI) | Cost mean | Unmet kWh mean | % saving vs ASAP |
-|--------|-------------------------|-----------|----------------|------------------|
-| ASAP | 16.82 [15.90, 17.74] | 16.82 | 0.00 | 0% |
-| Cheapest-hours | 13.70 [12.97, 14.44] | 13.70 | ~0.00 | ~18.5% |
-| EDF | 16.82 [15.90, 17.74] | 16.82 | 0.00 | ~0% |
-| Oracle (unfair) | 13.69 [12.96, 14.42] | 13.69 | 0.00 | ~18.6% |
+| Method | Objective mean (95% CI) | Unmet kWh mean | % saving vs ASAP |
+|--------|-------------------------|----------------|------------------|
+| ASAP | 16.82 [15.90, 17.74] | 0.00 | 0% |
+| Cheapest-hours | 13.70 [12.97, 14.44] | ~0.00 | ~18.0% |
+| EDF | 16.82 [15.90, 17.74] | 0.00 | ~0% |
+| **PPO** | **16.83 [15.92, 17.75]** | **0.07** | **~0% (does not beat ASAP)** |
+| Oracle (unfair) | 13.69 [12.96, 14.42] | 0.00 | ~18.1% |
 
-Objective = electricity cost + `unmet_penalty` × unmet kWh. Re-run evaluation anytime to regenerate these files.
+**Honest takeaway:** After 500k PPO steps (and a short hyperparameter tune), the learned policy roughly matches ASAP/EDF on objective and **does not beat the cheapest-hours heuristic** on any of the 100 test days (0/100). Cheapest ≈ Oracle here. Ablation (`results/learning_curve.json`): training with a **low** unmet penalty leaves more unmet energy than training with a **high** penalty.
+
+Objective = electricity cost + `unmet_penalty` × unmet kWh. Regenerate with `python -m chargewise.train` then `python -m chargewise.evaluate`.
 
 ## License
 
