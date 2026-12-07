@@ -127,13 +127,24 @@ Sanity checks on export (and in tests): schedule shape, station limit never exce
 
 ---
 
-## How to run what exists today (Phase 4)
+## Phase 5 — reading results without inventing them
+
+The React dashboard is a **viewer**. It fetches JSON from `/data/` and draws charts. If PPO lost, the UI shows that loss. That is intentional: portfolio demos that only show wins are easy to spot.
+
+Keyboard: skip link, focus rings, range sliders, and buttons are usable without a mouse.
+
+---
+
+## How to run what exists today (Phase 5)
 
 ```bash
+# Python side
 pip install -e ".[dev]"
 pytest
-ruff check src tests
-python -m chargewise.train
-python -m chargewise.evaluate
 python -m chargewise.export_dashboard
+
+# Dashboard
+cd dashboard
+npm install
+npm run dev
 ```

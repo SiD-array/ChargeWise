@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(46, 196, 182, 0.12), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(240, 162, 2, 0.08), transparent 50%),
+    linear-gradient(180deg, #070b10 0%, #0c1219 40%, #070b10 100%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(46, 196, 182, 0.35);
+}
+
+:focus-visible {
+  outline: 2px solid #2ec4b6;
+  outline-offset: 3px;
+}
+
+.section-pad {
+  @apply px-4 sm:px-6 lg:px-10 py-16 sm:py-20 max-w-6xl mx-auto;
+}
+
+.panel {
+  @apply rounded-xl bg-ink-800/70 shadow-panel backdrop-blur-sm;
+}
+
+.muted {
+  @apply text-mist/80;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-mist/15
+    bg-ink-700 px-3 py-2 text-sm font-medium text-foam transition
+    hover:border-teal/40 hover:bg-ink-700/80 disabled:opacity-40;
+}
+
+.btn-primary {
+  @apply btn border-teal/30 bg-teal/15 text-teal hover:bg-teal/25;
+}
+
+.input {
+  @apply rounded-lg border border-mist/15 bg-ink-900 px-3 py-2 text-sm text-foam;
+}

@@ -17,7 +17,7 @@ Hourly electricity prices change, and charging stations have a site-wide power l
 | 2 | Baselines + Oracle LP + metrics | done |
 | 3 | PPO training + 100-day evaluation | done |
 | 4 | Dashboard data export | done |
-| 5 | Interactive React dashboard | pending |
+| 5 | Interactive React dashboard | done |
 | 6 | Polish, Docker, deploy, interview Q&A | pending |
 
 ## Concept (preview)
@@ -101,6 +101,17 @@ Objective = electricity cost + `unmet_penalty` × unmet kWh. Regenerate with `py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Dashboard
+
+Interactive static site (Vite + React + TypeScript). **All numbers load from** `dashboard/public/data/*.json` — nothing is hard-coded.
+
+```bash
+cd dashboard
+npm install
+npm run dev      # http://localhost:5173
+npm run build    # production build in dashboard/dist
+```
 
 ## Learn more
 
